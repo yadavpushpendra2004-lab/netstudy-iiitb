@@ -6,9 +6,11 @@ import {
   SkipForward,
   AlertTriangle,
   ExternalLink,
-  Tv
+  Tv,
+  MessageSquareWarning
 } from "lucide-react";
 import type { LectureDTO, TopicDTO } from "@/lib/format";
+import { FeedbackModal } from "@/components/FeedbackModal";
 
 interface VideoPlayerProps {
   topic: TopicDTO;
@@ -61,6 +63,7 @@ export function VideoPlayer({
 }: VideoPlayerProps) {
   const [lectureIdx, setLectureIdx] = useState(0);
   const [playerError, setPlayerError] = useState(false);
+  const [feedbackOpen, setFeedbackOpen] = useState(false);
   const containerRef = useRef<HTMLDivElement>(null);
   const playerRef = useRef<YTPlayer | null>(null);
   const heartbeatRef = useRef<ReturnType<typeof setInterval> | null>(null);
@@ -219,6 +222,15 @@ export function VideoPlayer({
           </div>
 
           <div className="flex flex-wrap items-center gap-2">
+            <button
+              type="button"
+              onClick={() => setFeedbackOpen(true)}
+              className="flex items-center gap-1.5 rounded-lg border border-white/15 bg-white/5 px-3 py-2 text-xs font-semibold text-zinc-300 transition hover:bg-white/10 hover:text-white"
+            >
+              <MessageSquareWarning className="h-3.5 w-3.5 text-amber-400" />
+              Report / Feedback
+            </button>
+
             <a
               href={`https://www.youtube.com/results?search_query=${encodeURIComponent(
                 `${topic.title} ${topic.description || ""}`
@@ -296,6 +308,12 @@ export function VideoPlayer({
           </div>
         )}
       </div>
+      <FeedbackModal
+        isOpen={feedbackOpen}
+        onClose={() => setFeedbackOpen(false)}
+        topicTitle={topic.title}
+        subjectName={topic.description || undefined}
+      />
     </div>
   );
 }

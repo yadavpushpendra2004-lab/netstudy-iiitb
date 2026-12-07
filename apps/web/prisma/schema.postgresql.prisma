@@ -141,3 +141,20 @@ model UserProgress {
   @@unique([userId, topicId])
   @@index([userId, lastWatchedAt])
 }
+
+model Feedback {
+  id          String   @id @default(cuid())
+  userId      String?
+  userName    String   @default("Anonymous")
+  userEmail   String   @default("")
+  subjectCode String?
+  subjectName String?
+  topicTitle  String?
+  category    String   @default("General Feedback")
+  rating      Int      @default(5)
+  comment     String
+  pageUrl     String?
+  createdAt   DateTime @default(now())
+
+  @@index([createdAt])
+}

@@ -1,8 +1,10 @@
 "use client";
 
+import { useState } from "react";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
-import { Play, BarChart3, GraduationCap, LogOut } from "lucide-react";
+import { Play, BarChart3, GraduationCap, LogOut, MessageSquarePlus } from "lucide-react";
+import { FeedbackModal } from "@/components/FeedbackModal";
 
 interface NavbarProps {
   userName?: string;
@@ -12,6 +14,7 @@ interface NavbarProps {
 export function Navbar({ userName, subtitle }: NavbarProps) {
   const pathname = usePathname();
   const router = useRouter();
+  const [feedbackOpen, setFeedbackOpen] = useState(false);
 
   async function handleLogout() {
     await fetch("/api/auth/logout", { method: "POST" });
@@ -86,6 +89,14 @@ export function Navbar({ userName, subtitle }: NavbarProps) {
             Dashboard
           </Link>
           <button
+            type="button"
+            onClick={() => setFeedbackOpen(true)}
+            className="flex items-center gap-1.5 rounded-md border border-white/10 bg-white/5 px-3 py-1.5 text-xs font-medium text-zinc-200 transition hover:border-[#E50914]/50 hover:bg-[#E50914]/15 hover:text-white"
+          >
+            <MessageSquarePlus className="h-3.5 w-3.5 text-[#E50914]" />
+            <span className="hidden sm:inline">Feedback</span>
+          </button>
+          <button
             onClick={handleLogout}
             className="flex items-center gap-1.5 rounded-md border border-white/10 bg-white/5 px-3 py-1.5 text-xs font-medium text-zinc-300 transition hover:border-red-500/40 hover:bg-red-500/10 hover:text-white"
           >
@@ -94,6 +105,7 @@ export function Navbar({ userName, subtitle }: NavbarProps) {
           </button>
         </div>
       </div>
+      <FeedbackModal isOpen={feedbackOpen} onClose={() => setFeedbackOpen(false)} />
     </header>
   );
 }
