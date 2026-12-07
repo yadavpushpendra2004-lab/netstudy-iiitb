@@ -1,9 +1,9 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
-import { Play, BarChart3, GraduationCap, LogOut, MessageSquarePlus } from "lucide-react";
+import { Play, BarChart3, GraduationCap, LogOut, MessageSquarePlus, Shield } from "lucide-react";
 import { FeedbackModal } from "@/components/FeedbackModal";
 
 interface NavbarProps {
@@ -15,6 +15,16 @@ export function Navbar({ userName, subtitle }: NavbarProps) {
   const pathname = usePathname();
   const router = useRouter();
   const [feedbackOpen, setFeedbackOpen] = useState(false);
+  const [isAdmin, setIsAdmin] = useState(false);
+
+  useEffect(() => {
+    fetch("/api/auth/me")
+      .then((r) => (r.ok ? r.json() : null))
+      .then((d) => {
+        if (d?.user?.isAdmin) setIsAdmin(true);
+      })
+      .catch(() => {});
+  }, []);
 
   async function handleLogout() {
     await fetch("/api/auth/logout", { method: "POST" });
@@ -73,6 +83,19 @@ export function Navbar({ userName, subtitle }: NavbarProps) {
               <GraduationCap className="h-4 w-4" />
               Change Sem/Branch
             </Link>
+            {isAdmin && (
+              <Link
+                href="/admin"
+                className={`flex items-center gap-1.5 rounded-md px-3 py-1.5 text-sm font-bold transition ${
+                  pathname === "/admin"
+                    ? "bg-[#E50914] text-white"
+                    : "border border-[#E50914]/40 bg-[#E50914]/15 text-[#E50914] hover:bg-[#E50914]/25"
+                }`}
+              >
+                <Shield className="h-4 w-4" />
+                Creator Admin
+              </Link>
+            )}
           </nav>
         </div>
 

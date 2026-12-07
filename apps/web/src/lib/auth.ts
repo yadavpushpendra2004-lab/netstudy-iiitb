@@ -18,6 +18,25 @@ export interface SessionPayload {
   email: string;
 }
 
+const ADMIN_EMAILS = new Set(
+  (process.env.ADMIN_EMAILS || "yadavpushpendra2004@gmail.com")
+    .split(",")
+    .map((e) => e.trim().toLowerCase())
+    .filter(Boolean)
+);
+
+export function isCreatorAdminEmail(email?: string | null): boolean {
+  if (!email) return false;
+  return ADMIN_EMAILS.has(email.trim().toLowerCase());
+}
+
+export async function requireAdminSession(req: NextRequest): Promise<SessionPayload | null> {
+  const session = await getRequestSession(req);
+  if (!session) return null;
+  if (isCreatorAdminEmail(session.email)) return session;
+  return null;
+}
+
 export async function signSessionToken(
   payload: SessionPayload,
   rememberMe = true

@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { X, Star, Send, FileSpreadsheet, CheckCircle2 } from "lucide-react";
+import { X, Star, Send, CheckCircle2 } from "lucide-react";
 
 interface FeedbackModalProps {
   isOpen: boolean;
@@ -107,24 +107,16 @@ export function FeedbackModal({
             <CheckCircle2 className="mx-auto h-10 w-10 text-emerald-400" />
             <h3 className="mt-3 text-base font-bold text-white">Feedback Saved!</h3>
             <p className="mt-1 text-xs text-zinc-400">
-              Thank you! Your comment has been recorded and added to the Excel sheet.
+              Thank you! Your feedback has been recorded for the NetStudy team.
             </p>
-            <div className="mt-5 flex flex-wrap justify-center gap-3">
-              <a
-                href="/api/feedback/export"
-                download="netstudy-feedback.xlsx"
-                className="inline-flex items-center gap-1.5 rounded-lg border border-emerald-500/40 bg-emerald-500/15 px-4 py-2 text-xs font-bold text-emerald-300 hover:bg-emerald-500/25"
-              >
-                <FileSpreadsheet className="h-4 w-4" />
-                Download Excel (.xlsx)
-              </a>
+            <div className="mt-5 flex justify-center">
               <button
                 type="button"
                 onClick={() => {
                   setSubmitted(false);
                   onClose();
                 }}
-                className="rounded-lg bg-white/10 px-4 py-2 text-xs font-semibold text-white hover:bg-white/20"
+                className="rounded-lg bg-[#E50914] px-5 py-2 text-xs font-bold text-white hover:bg-[#f6121d]"
               >
                 Done
               </button>
@@ -193,16 +185,7 @@ export function FeedbackModal({
               <p className="text-xs text-red-400">{error}</p>
             )}
 
-            <div className="flex flex-wrap items-center justify-between gap-3 pt-1">
-              <a
-                href="/api/feedback/export"
-                download="netstudy-feedback.xlsx"
-                className="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-400 hover:underline"
-              >
-                <FileSpreadsheet className="h-4 w-4" />
-                Export All to Excel (.xlsx)
-              </a>
-
+            <div className="flex justify-end pt-1">
               <button
                 type="submit"
                 disabled={submitting}
