@@ -1,0 +1,5 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "nextjs",
+  "buildCommand": "node scripts/prepare-prisma.mjs && npx prisma db push --schema=prisma/schema.postgresql.prisma --accept-data-loss && node scripts/seed-if-empty.mjs && next build"
+}

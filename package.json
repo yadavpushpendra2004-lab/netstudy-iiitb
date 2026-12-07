@@ -1,0 +1,14 @@
+{
+  "name": "syllastream",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:web": "npm --workspace=apps/web run dev",
+    "build:web": "npm --workspace=apps/web run build",
+    "db:push": "npm --workspace=apps/web run db:push",
+    "db:seed": "npm --workspace=apps/web run db:seed"
+  }
+}

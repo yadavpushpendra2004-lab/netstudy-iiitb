@@ -1,0 +1,143 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Institute {
+  id         String   @id @default(cuid())
+  name       String
+  shortCode  String   @unique
+  websiteUrl String?
+  branches   Branch[]
+  users      User[]
+}
+
+model Branch {
+  id          String    @id @default(cuid())
+  instituteId String
+  name        String
+  code        String
+  institute   Institute @relation(fields: [instituteId], references: [id], onDelete: Cascade)
+  courses     Course[]
+  users       User[]
+
+  @@unique([instituteId, code])
+}
+
+model Course {
+  id         String     @id @default(cuid())
+  branchId   String
+  name       String
+  degreeType String     @default("B.Tech")
+  branch     Branch     @relation(fields: [branchId], references: [id], onDelete: Cascade)
+  semesters  Semester[]
+  users      User[]
+}
+
+model Semester {
+  id       String    @id @default(cuid())
+  courseId String
+  number   Int
+  course   Course    @relation(fields: [courseId], references: [id], onDelete: Cascade)
+  subjects Subject[]
+  users    User[]
+
+  @@unique([courseId, number])
+}
+
+model Subject {
+  id             String   @id @default(cuid())
+  semesterId     String
+  code           String
+  name           String
+  credits        Int      @default(4)
+  description    String   @default("")
+  referenceBooks String   @default("[]")
+  accentColor    String   @default("#E50914")
+  semester       Semester @relation(fields: [semesterId], references: [id], onDelete: Cascade)
+  units          Unit[]
+
+  @@index([semesterId])
+}
+
+model Unit {
+  id         String  @id @default(cuid())
+  subjectId  String
+  unitNumber Int
+  title      String
+  subject    Subject @relation(fields: [subjectId], references: [id], onDelete: Cascade)
+  topics     Topic[]
+
+  @@unique([subjectId, unitNumber])
+  @@index([subjectId, unitNumber])
+}
+
+model Topic {
+  id          String         @id @default(cuid())
+  unitId      String
+  orderIndex  Int
+  title       String
+  description String?
+  isHighYield Boolean        @default(false)
+  unit        Unit           @relation(fields: [unitId], references: [id], onDelete: Cascade)
+  lectures    Lecture[]
+  progress    UserProgress[]
+
+  @@unique([unitId, orderIndex])
+  @@index([unitId, orderIndex])
+}
+
+model Lecture {
+  id              String         @id @default(cuid())
+  topicId         String
+  title           String
+  sourceType      String         @default("youtube")
+  videoId         String
+  videoUrl        String
+  channelName     String
+  durationSeconds Int            @default(600)
+  priorityRank    Int            @default(1)
+  isActive        Boolean        @default(true)
+  topic           Topic          @relation(fields: [topicId], references: [id], onDelete: Cascade)
+  progress        UserProgress[]
+
+  @@index([topicId, isActive, priorityRank])
+}
+
+model User {
+  id            String         @id @default(cuid())
+  email         String         @unique
+  passwordHash  String
+  fullName      String
+  emailVerified Boolean        @default(false)
+  instituteId   String?
+  branchId     String?
+  courseId     String?
+  semesterId   String?
+  createdAt    DateTime       @default(now())
+  institute    Institute?     @relation(fields: [instituteId], references: [id])
+  branch       Branch?        @relation(fields: [branchId], references: [id])
+  course       Course?        @relation(fields: [courseId], references: [id])
+  semester     Semester?      @relation(fields: [semesterId], references: [id])
+  progress     UserProgress[]
+}
+
+model UserProgress {
+  id             String   @id @default(cuid())
+  userId         String
+  topicId        String
+  lectureId      String?
+  watchedSeconds Int      @default(0)
+  isCompleted    Boolean  @default(false)
+  lastWatchedAt  DateTime @default(now())
+  user           User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  topic          Topic    @relation(fields: [topicId], references: [id], onDelete: Cascade)
+  lecture        Lecture? @relation(fields: [lectureId], references: [id], onDelete: SetNull)
+
+  @@unique([userId, topicId])
+  @@index([userId, lastWatchedAt])
+}

@@ -1,0 +1,4209 @@
+[
+  {
+    "semester": 1,
+    "code": "MCA-1001",
+    "name": "Fundamental of Computer Programming",
+    "credits": 4,
+    "referenceBooks": [
+      "Kernighan, B.W. and D. M. Ritchie, The C Programming Language, 2nd ed., Pearson",
+      "Education India, 2015.",
+      "Yashavant Kanetkar, Let Us C: Authentic Guide to C Programming Language (18th",
+      "Edition), BPB Publications, India, 2021."
+    ],
+    "units": [
+      {
+        "unitNumber": 1,
+        "title": "Fundamentals of Programming",
+        "topics": [
+          "Brief History of Computing and Computers",
+          "Basic Organization of Computer",
+          "Representing Information as Bit Patterns",
+          "Number System",
+          "Basics of Computer Languages",
+          "Generation of Programming Languages",
+          "Compilers",
+          "Interpreter",
+          "Programming Environments and Debugging",
+          "Types of Errors and Debugging Techniques",
+          "Problem-Solving Aspects",
+          "Introduction to Algorithms",
+          "Flowcharts",
+          "Pseudocode"
+        ]
+      },
+      {
+        "unitNumber": 2,
+        "title": "Basic Programming and Control Statements",
+        "topics": [
+          "Structure of C Program",
+          "Life Cycle of Program from Source Code to Executable",
+          "Keywords",
+          "Identifiers",
+          "Primitive Data Types in C",
+          "Variables",
+          "Constants",
+          "Input/output Statements in C",
+          "Operators",
+          "Type Conversion and Type Casting",
+          "Conditional Branching Statements",
+          "Iterative Statements",
+          "Nested Loops",
+          "Break and Continue Statements"
+        ]
+      },
+      {
+        "unitNumber": 3,
+        "title": "Modular Programming and Recursion",
+        "topics": [
+          "Functions",
+          "Declaration",
+          "Definition",
+          "Call and Return",
+          "Call by Value",
+          "Call by Reference",
+          "Showcase Stack Usage with help of Debugger",
+          "Scope of Variables",
+          "Storage Classes",
+          "Recursive Functions",
+          "Recursion vs Iteration"
+        ]
+      },
+      {
+        "unitNumber": 4,
+        "title": "Array-based Programming",
+        "topics": [
+          "Arrays",
+          "One-dimensional",
+          "Two Dimensional",
+          "and Multidimensional Arrays",
+          "Operations on Array",
+          "Traversal",
+          "Insertion",
+          "Deletion",
+          "Merging and Searching",
+          "Inter-Function Communication via Arrays",
+          "Passing a Row",
+          "Passing the Entire Array",
+          "Matrices",
+          "Strings",
+          "Read Operation",
+          "Writing and Manipulating Strings"
+        ]
+      },
+      {
+        "unitNumber": 5,
+        "title": "C Pointers, DMA and Structure",
+        "topics": [
+          "Pointers",
+          "Understanding Computer Memory",
+          "Accessing via Pointers",
+          "Pointers to Arrays",
+          "Drawback of Pointers",
+          "Dynamic Memory Allocation",
+          "Structures",
+          "and Unions"
+        ]
+      },
+      {
+        "unitNumber": 6,
+        "title": "File in C Programming",
+        "topics": [
+          "File Handling",
+          "File Redirection",
+          "File Pointers",
+          "Preprocessor",
+          "Library Functions",
+          "Low-Level Programming"
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 1,
+    "code": "MCA-1002",
+    "name": "Discrete Mathematics",
+    "credits": 4,
+    "referenceBooks": [
+      "Rosen, Kenneth H., Krithivasan, Kamala. Discrete Mathematics and Its Applications.",
+      "Singapore: McGraw-Hill, 2013.",
+      "Richard Johnsonbaugh, Discrete Mathematics, 8th Edition. DePaul University, Chicago,",
+      "Pearson, 2017."
+    ],
+    "units": [
+      {
+        "unitNumber": 1,
+        "title": "Sets",
+        "topics": [
+          "Methods for describing a set",
+          "listing elements",
+          "set builder notation",
+          "Venn diagrams",
+          "Union",
+          "intersection",
+          "set difference",
+          "complement",
+          "Cartesian product",
+          "Power sets",
+          "Cardinality of finite sets",
+          "Inclusion-exclusion principle",
+          "Proof Technique: Mathematical Induction"
+        ]
+      },
+      {
+        "unitNumber": 2,
+        "title": "Relations",
+        "topics": [
+          "Reflexivity",
+          "symmetry",
+          "antisymmetric",
+          "transitivity",
+          "Equivalence relations",
+          "Equivalence class",
+          "Functions: Domain",
+          "target",
+          "and range/image of a function",
+          "Surjections",
+          "injections",
+          "bijections",
+          "Inverses",
+          "Composition",
+          "Partial Ordering sets",
+          "Linear Ordering",
+          "Hasse Diagrams",
+          "Maximum and Minimum elements",
+          "Lattices",
+          "The pigeonhole principle",
+          "Algebraic Structure: Group",
+          "Ring",
+          "Field"
+        ]
+      },
+      {
+        "unitNumber": 3,
+        "title": "Basic Logic",
+        "topics": [
+          "Propositional logic",
+          "Logical connectives",
+          "Truth tables",
+          "Tautology and Contradiction",
+          "Disjunctive normal form",
+          "Conjunctive normal form",
+          "Validity of a well-formed formula",
+          "Propositional inference rules (e.g., modus ponens, modus)",
+          "Universal and existential quantifiers and their negations"
+        ]
+      },
+      {
+        "unitNumber": 4,
+        "title": "Trees and Graphs",
+        "topics": [
+          "Trees",
+          "Properties of the tree",
+          "Traversal strategies",
+          "Introduction to Graphs and their basic properties: degree",
+          "path",
+          "cycle",
+          "subgraph",
+          "isomorphism",
+          "Eulerian and Hamiltonian walk",
+          "graph coloring",
+          "planar graph",
+          "Undirected graphs",
+          "directed graphs",
+          "weighted graphs",
+          "spanning tree",
+          "Spanning tree algorithms",
+          "forests",
+          "Graph isomorphism",
+          "covering",
+          "and Partitioning",
+          "Bipartite graph",
+          "chromatic number",
+          "Chromatic Partitioning",
+          "Chromatic Polynomial",
+          "matching",
+          "covering – four color problems"
+        ]
+      },
+      {
+        "unitNumber": 5,
+        "title": "Recurrence Relations",
+        "topics": [
+          "Definition of recurrence relations",
+          "Formulating recurrence relations",
+          "Linear homogeneous recurrence relations with constant coefficients",
+          "Solving linear homogeneous recurrence relations with constant coefficients of degree two when the characterist",
+          "Particular solutions of nonlinear homogeneous recurrence relation",
+          "Solution of recurrence relation by the method of generation functions"
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 1,
+    "code": "MCA-1003",
+    "name": "Computer Organization and Architecture",
+    "credits": 4,
+    "referenceBooks": [
+      "D. A. Pattersen and J. L. Hennesy, Computer Computer Architecture: A Quantitative",
+      "Approach, 6th Edition, Morgan Kaufman, 2019.",
+      "William Stalling, Computer Organization & Architecture, 11th Edition. Pearson",
+      "Education, 2022."
+    ],
+    "units": [
+      {
+        "unitNumber": 1,
+        "title": "Overview of Computer Architecture and Organization",
+        "topics": [
+          "Contrast between computer architecture and organization",
+          "Fundamentals of computer architecture",
+          "Organization of von Neumann machine",
+          "Computers Classification: Micro",
+          "Mini",
+          "Mainframe and Super Computer",
+          "System Bus and Interconnection",
+          "Structure of IAS",
+          "Fundamental Concepts: Fetching and storing a word in Memory",
+          "Register Transfer"
+        ]
+      },
+      {
+        "unitNumber": 2,
+        "title": "Computer Arithmetic and Machine Instruction",
+        "topics": [
+          "Control word",
+          "Stack Organization",
+          "Register Stack",
+          "Memory Stack",
+          "Instruction Format: Three Address",
+          "Two Address",
+          "One Address and Zero Address Instruction",
+          "Addressing Modes: Types of Addressing modes",
+          "Numerical Examples",
+          "Program Relocation",
+          "Compaction"
+        ]
+      },
+      {
+        "unitNumber": 3,
+        "title": "Data Transfer & Manipulation",
+        "topics": [
+          "Data transfer",
+          "Data Manipulation",
+          "Arithmetic",
+          "Logical & Bit Manipulation Instruction",
+          "Program Control: Conditional Branch Instruction",
+          "Subroutine",
+          "Program Interrupt",
+          "Types of Interrupt",
+          "I-Cycle",
+          "Interrupt and Class of Interrupts",
+          "RISC & CISC Characteristic",
+          "Control Unit Design: Instruction sequencing",
+          "Instruction interpretation",
+          "control memory",
+          "Hardwired Control",
+          "Micro programmed Control",
+          "Micro programmed Computers"
+        ]
+      },
+      {
+        "unitNumber": 4,
+        "title": "I/O Organization",
+        "topics": [
+          "Bus control",
+          "Serial I/O",
+          "Asynchronous and synchronous modes",
+          "Program controlled: Asynchronous",
+          "synchronous & Interrupt driven modes",
+          "DMA mode",
+          "interrupt controller and DMA controller",
+          "Memory System Organization and Architecture: Memory system hierarchy",
+          "main memory organization",
+          "cache memory",
+          "virtual memory"
+        ]
+      },
+      {
+        "unitNumber": 5,
+        "title": "Intel 8085",
+        "topics": [
+          "Functional Block Diagram",
+          "Pin Configuration",
+          "Description of each Block: Registers",
+          "Flag",
+          "Data and Address Bus including Bidirectional Address/Data Bus",
+          "Timing and Control Unit",
+          "Interrupts",
+          "Instructions: Op-Code and Operands Addressing Modes",
+          "Instructions and Data Flow",
+          "Basic Assembly Language Programming using 8085 Instruction Sets Addition",
+          "Subtraction",
+          "Multiplication and Division",
+          "Simple Sequence Programs"
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 1,
+    "code": "MCA-1004",
+    "name": "Operating System",
+    "credits": 4,
+    "referenceBooks": [
+      "A.Silberschatz, Galvin, B.Peter, G. Gagne, Operating System Concepts. 10th Edition,",
+      "United Kingdom: Wiley, 2021.",
+      "Tanenbaum, H.",
+      "Bos, Modern"
+    ],
+    "units": [
+      {
+        "unitNumber": 1,
+        "title": "Evolution of OS",
+        "topics": [
+          "The Evolution of Operating Systems (OS)",
+          "Fundamental goals of operating systems overview of essential features of OS operation",
+          "Overview of OS: multiprogramming",
+          "Batch",
+          "interactive",
+          "time sharing",
+          "distributed and real-time operating systems",
+          "Concurrency and parallelism"
+        ]
+      },
+      {
+        "unitNumber": 2,
+        "title": "Process Management and Scheduling",
+        "topics": [
+          "Concept of process and process synchronization",
+          "process states",
+          "process state transitions",
+          "the process control block",
+          "operations on processes",
+          "suspend and resume",
+          "interrupt processing",
+          "mutual exclusion",
+          "the producer/consumer problem",
+          "the critical section problem",
+          "semaphores",
+          "classical problems in concurrency",
+          "inter-process communication",
+          "Issues in user service and system performance"
+        ]
+      },
+      {
+        "unitNumber": 3,
+        "title": "Process Synchronization and Deadlocks",
+        "topics": [
+          "Synchronization primitives and problems",
+          "deadlocks (essential topics: Peterson's algorithm, monitors)",
+          "detection and prevention of deadlocks",
+          "dynamic resource allocation"
+        ]
+      },
+      {
+        "unitNumber": 4,
+        "title": "Memory Management",
+        "topics": [
+          "Memory fragmentation and techniques for memory reuse paging",
+          "virtual memory management using paging",
+          "Segmentation",
+          "Distributed and Multiprocessor Systems"
+        ]
+      },
+      {
+        "unitNumber": 5,
+        "title": "File Management",
+        "topics": [
+          "File systems",
+          "implementation of file Operations",
+          "Protection of files"
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 1,
+    "code": "MCA-1005",
+    "name": "Fundamentals of Management",
+    "credits": 4,
+    "referenceBooks": [
+      "S. W. Lowe, Fundamentals of Risk Management: M67: 2023-24 Study Text. United",
+      "Kingdom: Chartered Insurance Institute, 2023.",
+      "Bright, A. H.",
+      "Cortes, Principles"
+    ],
+    "units": [
+      {
+        "unitNumber": 1,
+        "title": "Introduction to Management",
+        "topics": [
+          "Fundamentals of management",
+          "Nature and scope",
+          "Skills and roles of management",
+          "Functions",
+          "Levels of management",
+          "Challenges of management",
+          "Evolution of management",
+          "Classical approach",
+          "Scientific and administrative management"
+        ]
+      },
+      {
+        "unitNumber": 2,
+        "title": "Planning and Decision Making",
+        "topics": [
+          "General framework for planning",
+          "Types of plans",
+          "Management by objectives",
+          "Development of business strategy",
+          "Programmed and non- programmed decisions",
+          "Steps in problem Solving and decision making",
+          "Bounded rationality and influences on decision making",
+          "Group problem solving",
+          "Creativity and innovation in work"
+        ]
+      },
+      {
+        "unitNumber": 3,
+        "title": "Organization and Human Resource Management",
+        "topics": [
+          "Principles of organization",
+          "Organizational design & structures",
+          "Departmentalization",
+          "Delegation",
+          "Empowerment",
+          "Centralization",
+          "Decentralization",
+          "Recentralization",
+          "Organizational culture",
+          "Organizational climate and organizational change",
+          "Human resource management",
+          "Business strategy",
+          "Talent management",
+          "Models and strategic human resource planning",
+          "Recruitment and selection",
+          "Training and development"
+        ]
+      },
+      {
+        "unitNumber": 4,
+        "title": "Leading and Motivation",
+        "topics": [
+          "Leadership",
+          "Power and authority",
+          "Leadership styles",
+          "Behavioral leadership",
+          "Situational leadership",
+          "Leadership skills",
+          "Leader as mentor and coach",
+          "Leadership during adversity and crisis",
+          "Handling employee and customer complaints",
+          "Team motivation",
+          "Types of motivation",
+          "Understanding work teams",
+          "Motivation",
+          "Leadership and communication and Interpersonal skills",
+          "Relationship between motivation",
+          "Performance and engagement",
+          "Content motivational theories"
+        ]
+      },
+      {
+        "unitNumber": 5,
+        "title": "Controlling",
+        "topics": [
+          "Concept",
+          "Types and strategies for control",
+          "Steps in control process",
+          "Budgetary and Non- Budgetary controls",
+          "Planning",
+          "control relationship",
+          "Control techniques Characteristics of team"
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 1,
+    "code": "MCA-1006",
+    "name": "Problem Solving Lab using Python",
+    "credits": 2,
+    "referenceBooks": [
+      "Harry R Lewis and Christos H Papadimitriou, Elements of the Theory of Computation,",
+      "Prentice Hall of India, Pearson Education, New Delhi, 2003.",
+      "Krithivasan, K., Introduction",
+      "Computation. India: Pearson Education, 2009."
+    ],
+    "units": [
+      {
+        "unitNumber": 1,
+        "title": "Basic Python Programming",
+        "topics": [
+          "Understand Python syntax and its role in programming",
+          "write simple Python programs using variables",
+          "loops",
+          "and conditionals",
+          "apply Python coding conventions for readability and maintainability"
+        ]
+      },
+      {
+        "unitNumber": 2,
+        "title": "Functions and Modular Programming",
+        "topics": [
+          "Define functions with parameters and return values",
+          "utilize functions to encapsulate code and enhance reusability",
+          "implement modular programming to organize and structure code"
+        ]
+      },
+      {
+        "unitNumber": 3,
+        "title": "Data Manipulation and Structures",
+        "topics": [
+          "Manipulate strings",
+          "lists",
+          "tuples",
+          "and dictionaries effectively",
+          "perform operations on data structures to solve practical problems",
+          "apply built-in functions for data transformation and manipulation"
+        ]
+      },
+      {
+        "unitNumber": 4,
+        "title": "Algorithms and Problem Solving",
+        "topics": [
+          "Develop algorithmic thinking and problem- solving skills",
+          "analyze problem statements and design algorithmic solutions",
+          "implement algorithms for searching",
+          "sorting",
+          "and other tasks"
+        ]
+      },
+      {
+        "unitNumber": 5,
+        "title": "Application Development and Libraries",
+        "topics": [
+          "Develop small-scale applications using Python",
+          "utilize Python libraries and modules to add functionalities",
+          "integrate external libraries for tasks like data visualization"
+        ]
+      },
+      {
+        "unitNumber": 6,
+        "title": "Project and Practical Applications",
+        "topics": [
+          "Apply concepts learned throughout the course to design and implement a Python project",
+          "Develop a complete Python program that solves a real-world problem or simulates a scenario",
+          "Present and demonstrate the project",
+          "showcasing proficiency in Python programming"
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 2,
+    "code": "MCA-2001",
+    "name": "Data Structure and Algorithms",
+    "credits": 4,
+    "referenceBooks": [
+      "E. Horowitz, S.Sahni, Fundamentals of Data Structures In C. India: Orient",
+      "BlackSwan, 2012.",
+      "Cormen, H.Thomas,Leiserson, E.Charles,Rivest, L.Ronald, C. Stein, Introduction to",
+      "Algorithms Third Edition. United States: MIT Press, 2009."
+    ],
+    "units": [
+      {
+        "unitNumber": 1,
+        "title": "Introduction of Data Structure",
+        "topics": [
+          "Abstract data types",
+          "data representation",
+          "elementary data types",
+          "algorithm analysis and asymptotic notations",
+          "Arrays- types of Arrays",
+          "Array based List implementation",
+          "Linked list- representation and operations of Linked lists",
+          "types of Linked list",
+          "Recursion- linear",
+          "binary",
+          "and multiple recursions"
+        ]
+      },
+      {
+        "unitNumber": 2,
+        "title": "Stack and Queue Data Structure",
+        "topics": [
+          "Stacks- representation of Stacks and basic operations",
+          "applications of Stacks",
+          "Prefix",
+          "Postfix and Infix notations and conversion",
+          "Recursion",
+          "Queues types of Queues and its application",
+          "implementation of Stack and Queue using Linked list"
+        ]
+      },
+      {
+        "unitNumber": 3,
+        "title": "Search Structures",
+        "topics": [
+          "Trees- Ordinary and Binary trees terminology",
+          "properties of binary trees",
+          "binary tree ADT",
+          "representations",
+          "recursive and non-recursive traversals",
+          "binary search trees",
+          "AVL trees",
+          "2-3 trees",
+          "2-3-4 trees",
+          "Red-black trees",
+          "B-trees",
+          "Graphs- Graphs terminology",
+          "Graph ADT",
+          "graph traversals/search methods-DFS and BFS",
+          "applications of Graphs-Minimum cost spanning tree using Kruskal’s and Prim’s algorithm",
+          "Dijkstra’s algorithm for Single Source Shortest Path Problem"
+        ]
+      },
+      {
+        "unitNumber": 4,
+        "title": "Searching and Sorting",
+        "topics": [
+          "Linear and binary search methods",
+          "review of hashing",
+          "hash function",
+          "collision resolution techniques in hashing",
+          "separate chaining",
+          "open addressing",
+          "linear probing",
+          "quadratic probing",
+          "double hashing",
+          "rehashing",
+          "extendible hashing",
+          "Sorting –bubble sort",
+          "insertion sort",
+          "quick sort",
+          "merge sort",
+          "heap sort",
+          "radix sort",
+          "comparison of sorting methods"
+        ]
+      },
+      {
+        "unitNumber": 5,
+        "title": "Algorithmic Paradigms",
+        "topics": [
+          "Greedy Strategy",
+          "Dynamic programming",
+          "Backtracking",
+          "Branch-and-Bound",
+          "Randomized algorithms"
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 2,
+    "code": "MCA-2002",
+    "name": "Numerical Analysis",
+    "credits": 4,
+    "referenceBooks": [
+      "S.S. Sastry, Numerical Analysis, Prentice-Hall India (module I), 4th Edition,2012.",
+      "G. Dahlquist, Å. Björck, Numerical Methods, Courier CorporationPublication, 2003.",
+      "D. Bertsimas, J. N. Tsitsiklis, Introduction to Linear Optimization. Athena Scientific,",
+      "Belmont, MA, ISBN 1886529191,1997."
+    ],
+    "units": [
+      {
+        "unitNumber": 1,
+        "title": "Number Systems and Errors",
+        "topics": [
+          "Conversion between Different Number Systems",
+          "Floating Point Representation",
+          "Definitions of Error",
+          "Round-off Errors"
+        ]
+      },
+      {
+        "unitNumber": 2,
+        "title": "Elements of Numerical Linear Algebra",
+        "topics": [
+          "Direct Methods for Solving Systems of Linear Equations -Iterative Methods",
+          "Triangular systems",
+          "Gaussian elimination",
+          "Pivoting strategies",
+          "Gauss-Jordan method",
+          "Matrix inversion",
+          "Triangular factorization",
+          "Iterative Methods- Jacobi method",
+          "Gauss-Seidel method"
+        ]
+      },
+      {
+        "unitNumber": 3,
+        "title": "Solving Equations & Polynomial Interpolation",
+        "topics": [
+          "Fixed Point Method",
+          "Bracketing Methods-Bisection method",
+          "Regula-falsi method",
+          "Newton’s Method",
+          "Secant Method",
+          "Polynomial Interpolation-Forms of Polynomials",
+          "Polynomial Interpolation Methods",
+          "Lagrange method",
+          "The method of undetermined coefficients"
+        ]
+      },
+      {
+        "unitNumber": 4,
+        "title": "Numerical Integration & Numerical Solution of Differential Equations",
+        "topics": [
+          "Trapezoidal Rule",
+          "Simpson’s Rule",
+          "Composite Simpson’s rule",
+          "Approximate Sums",
+          "Solution of a Differential Equation by Taylor Series and Picard’s Methods",
+          "Euler’s Method",
+          "Discretization Error",
+          "Runge’s Methods of second-order and third-order",
+          "Fourth-order Runge-Kutta method",
+          "Numerical solution of Partial Differential Equations"
+        ]
+      },
+      {
+        "unitNumber": 5,
+        "title": "Numerical solution of Partial Differential Equations(PDE) – General linear Parti",
+        "topics": [
+          "Numerical solution of Partial Differential Equations(PDE) – General linear Partial Differential Equations",
+          "Classifications (Elliptic, Parabolic, Hyperbolic PDE)",
+          "Solution of Laplace",
+          "Poisson",
+          "Heat and Wave Equations by Different Methods"
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 2,
+    "code": "MCA-2003",
+    "name": "Object Oriented Programming",
+    "credits": 4,
+    "referenceBooks": [
+      "Paul Deitel, Harvey Deitel ,C++20 for programmers: An Objects-Natural Approach, 3rd",
+      "Edition , 2020.",
+      "Gerardus Blokdyk, Object Oriented Programming, 2nd edition, 2018.",
+      "List of Reference Books"
+    ],
+    "units": [
+      {
+        "unitNumber": 1,
+        "title": "Introduction to Object-Oriented Programming",
+        "topics": [
+          "Overview and properties of OOPs",
+          "Object-oriented vs",
+          "Procedural programming",
+          "Pillars of OOPs: Encapsulation",
+          "Abstraction",
+          "Inheritance",
+          "and Polymorphism",
+          "Data Types",
+          "Variables",
+          "Arrays",
+          "Operators",
+          "Control Statements",
+          "Programming Structures"
+        ]
+      },
+      {
+        "unitNumber": 2,
+        "title": "OOPS Concepts",
+        "topics": [
+          "Classes and Objects",
+          "Creating classes and objects",
+          "Accessing members of class",
+          "Accessing object properties and methods",
+          "Constructors and destructors",
+          "Default Constructor",
+          "Parameterized Constructor",
+          "Copy Constructor",
+          "The Default Copy Constructor",
+          "Objects as Function Arguments",
+          "Returning Objects from Functions",
+          "Structures and Classes",
+          "Memory allocation for Objects",
+          "Static members",
+          "Member functions defined outside the class"
+        ]
+      },
+      {
+        "unitNumber": 3,
+        "title": "Inheritance",
+        "topics": [
+          "Inheriting from a class",
+          "Overriding methods",
+          "Fundamental of operator overloading",
+          "Restriction on operator overloading",
+          "Abstract classes",
+          "Polymorphism",
+          "Dynamic binding",
+          "Virtual functions",
+          "Overloading unary and binary operator",
+          "Data Conversion"
+        ]
+      },
+      {
+        "unitNumber": 4,
+        "title": "C++ Program",
+        "topics": [
+          "Features",
+          "Comments",
+          "Output Operators",
+          "I/O stream File",
+          "Namespace",
+          "C++ Statements",
+          "Variable",
+          "Input Operator",
+          "Cascading I/O Operator",
+          "Example with Class",
+          "Structure of C++",
+          "Creating Source File",
+          "Compiling and Linking"
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 2,
+    "code": "MCA-2004",
+    "name": "Microprocessors",
+    "credits": 4,
+    "referenceBooks": [
+      "S.Ramesh Goankar, 8085 Microprocessor, 6th Edition, Prentice Hall, 2013.",
+      "Liu, Gibson, Microcomputer Systems: 8086/8088 family: Architecture, Programming",
+      "and Design, PHI, 1997.",
+      "List of Reference Books"
+    ],
+    "units": [
+      {
+        "unitNumber": 1,
+        "title": "Introduction & Architecture of 8085",
+        "topics": [
+          "Introduction to Microprocessor",
+          "its historical background and Microprocessor applications",
+          "INTEL 8085: Microprocessor Architecture and its operations",
+          "8085 MPU and its architecture",
+          "8085 instruction cycle and timing diagram",
+          "Memory read and Memory Write operations",
+          "Instructions for 8085: Data movement",
+          "Arithmetic and logic",
+          "and branch control instructions",
+          "RISC v/s CISC processors"
+        ]
+      },
+      {
+        "unitNumber": 2,
+        "title": "Introduction & Architecture of 8086",
+        "topics": [
+          "INTEL 8086: Introduction",
+          "8086 Architecture",
+          "real and Protected mode",
+          "Memory Addressing",
+          "Memory Paging",
+          "Addressing Modes",
+          "Pin diagram of 8086"
+        ]
+      },
+      {
+        "unitNumber": 3,
+        "title": "Introduction of various types of Instruction Set",
+        "topics": [
+          "Various types of instructions: Data movement",
+          "Arithmetic and logic",
+          "and program control"
+        ]
+      },
+      {
+        "unitNumber": 4,
+        "title": "Interrupts and Controller",
+        "topics": [
+          "8259 Interrupt controller",
+          "Basic DMA operation and 8237 DMA Controller"
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 2,
+    "code": "MCA -2005",
+    "name": "Software Engineering",
+    "credits": 4,
+    "referenceBooks": [
+      "Pressman, Roger S., Maxim, Bruce R.. Software Engineering: A Practitioner's",
+      "Approach. United Kingdom: McGraw-Hill Education, 2020.",
+      "R. Mall, Fundamentals of Software Engineering, Prentice Hall of India, 2018..",
+      "List of Reference Books"
+    ],
+    "units": [
+      {
+        "unitNumber": 1,
+        "title": "Introduction to Software Engineering",
+        "topics": [
+          "The Evolving Role of Software",
+          "Software Engineering importance",
+          "emergence",
+          "Phases of software development",
+          "Feasibility study",
+          "and Requirement Analysis",
+          "Design",
+          "Implementation",
+          "Testing",
+          "and Maintenance phases",
+          "Software Myths",
+          "A generic view of Process: Software Engineering-A Layered Technology",
+          "A process framework"
+        ]
+      },
+      {
+        "unitNumber": 2,
+        "title": "Software Life Cycle Models",
+        "topics": [
+          "Models: The Incremental model",
+          "The RAD model",
+          "Evolutionary Process models: prototyping",
+          "Spiral",
+          "The Concurrent Development model",
+          "and Agile model",
+          "Compare Life cycle models",
+          "An Agile view of Process: What is Agility",
+          "Agile Process models: XP",
+          "DSDM",
+          "Scrum",
+          "Crystal"
+        ]
+      },
+      {
+        "unitNumber": 4,
+        "title": "UML",
+        "topics": [
+          "Conceptual model of UML",
+          "basic structural modeling",
+          "class diagrams",
+          "sequence diagrams",
+          "collaboration diagrams",
+          "use case diagrams",
+          "Requirement Capture with Use case building blocks of Use Case diagram - actors",
+          "use case guidelines for use case models",
+          "component diagrams",
+          "Activity diagram: Elements of Activity Diagram - Action state",
+          "Activity state",
+          "Object",
+          "Node",
+          "Control and Object flow",
+          "Transition (Fork, Merge, Join)"
+        ]
+      },
+      {
+        "unitNumber": 3,
+        "title": "Requirements Analysis and Design",
+        "topics": [
+          "Requirement Analysis",
+          "Analysis process",
+          "Requirements specification",
+          "desirable characteristics of an SRS",
+          "structure of an SRS document",
+          "Data Flow Diagrams - Role of Software Architecture and Architecture",
+          "Views - Planning for a Software Project",
+          "Software Design",
+          "Software design concepts",
+          "Function Oriented Design and its Complexity Metrics",
+          "Object Oriented Design and its Complexity Metrics",
+          "Detailed Design"
+        ]
+      },
+      {
+        "unitNumber": 4,
+        "title": "Software Implementation and Testing",
+        "topics": [
+          "Software Coding",
+          "Programming Principles and Coding Guidelines",
+          "Method of Incrementally Developing Code",
+          "Managing the Evolving Code",
+          "Testing",
+          "Unit Testing and Code Inspection",
+          "Testing Concepts and Testing Process",
+          "Design of Test Case and Test Plan",
+          "Black-Box Testing",
+          "White Box Testing"
+        ]
+      },
+      {
+        "unitNumber": 5,
+        "title": "Software Project Management",
+        "topics": [
+          "Software Project Management Framework - methods to estimate project time and cost",
+          "Resource Management",
+          "Identification",
+          "Analysis",
+          "mitigation",
+          "and monitoring of Project Risks - Ensuring Project quality and quality management",
+          "Configuration Management",
+          "Change management",
+          "CMMI",
+          "different levels and need of accreditation"
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 2,
+    "code": "MCA-2006",
+    "name": "Computational Techniques Lab",
+    "credits": 2,
+    "referenceBooks": [
+      "J. Niederst Robbins, Learning Web Design: A Beginner's Guide to HTML, CSS,",
+      "JavaScript, and Web Graphics, 5thEdition. O'Reilly Media, 2018.",
+      "J. Duckett, HTML and CSS: Design and Build Websites. Wiley, 2011.",
+      "M. Haverbeke, Eloquent JavaScript: A Modern Introduction to Programming,"
+    ],
+    "units": [
+      {
+        "unitNumber": 1,
+        "title": "Web Basics",
+        "topics": [
+          "Protocol",
+          "Internet",
+          "TCP/IP Protocol",
+          "HTTP",
+          "Client Server Technology",
+          "Working of Website",
+          "List of Web servers",
+          "Types of Languages",
+          "Compiler vs Interpreter",
+          "Meaning of Full Stack Developer",
+          "Skills Required for Website Development",
+          "List of Famous Software’s for Web Development"
+        ]
+      },
+      {
+        "unitNumber": 2,
+        "title": "Front End Web Development",
+        "topics": [
+          "HTML: Introduction to HTML5",
+          "Element and Attribute",
+          "Creating Tables",
+          "Embedding Contents",
+          "Working with Forms",
+          "Meta Tags",
+          "iFrames",
+          "List of all HTML Tags in Single Page",
+          "CSS: Introduction to CSS3",
+          "Inline CSS",
+          "CSS Comments",
+          "Internal CSS",
+          "External CSS",
+          "Linking CSS",
+          "How to Debug CSS Code",
+          "CSS Box",
+          "CSS Floating Columns",
+          "Positioning Elements"
+        ]
+      },
+      {
+        "unitNumber": 3,
+        "title": "JAVASCRIPT",
+        "topics": [
+          "Introduction to JavaScript",
+          "JavaScript Terminology",
+          "How to Debug JavaScript Code",
+          "JavaScript Language Syntax",
+          "Projects with JavaScript",
+          "BOOTSTRAP: Overview of Bootstrap",
+          "how to use Bootstrap",
+          "Project 1: Starter Website with Bootstrap",
+          "Project 2: Personal Portfolio Page"
+        ]
+      },
+      {
+        "unitNumber": 4,
+        "title": "Back End Web Development",
+        "topics": [
+          "PHP: Setting up the PHP Environment",
+          "PHP Language Basics",
+          "Variable and Constants",
+          "Expressions and Operators",
+          "Data Types",
+          "Namespaces",
+          "Control Structures",
+          "Strings",
+          "Arrays",
+          "Functions",
+          "Handling Exceptions",
+          "Files",
+          "Date and Time"
+        ]
+      },
+      {
+        "unitNumber": 5,
+        "title": "MYSQL, WORDPRESS, PHP OOP",
+        "topics": [
+          "Introduction to xml",
+          "Complete understanding of JSON",
+          "Introduction to rest and API and PROJECTS: Complete Website with PHP",
+          "Complete Website with WordPress"
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 3,
+    "code": "MCA-3001",
+    "name": "Database Management System",
+    "credits": 4,
+    "referenceBooks": [
+      "A.Silberschatz, H. F.Korth, S.",
+      "Sudarshan, Database",
+      "Concepts. United",
+      "Kingdom: McGraw-Hill Education, 2011."
+    ],
+    "units": [
+      {
+        "unitNumber": 1,
+        "title": "Introduction",
+        "topics": [
+          "DBMS Historical Perspective",
+          "File Versus a DBMS",
+          "Advantages of DBMS",
+          "Architecture of DBMS",
+          "Data Independence",
+          "Database Languages & Interfaces",
+          "Database Administrator",
+          "Database Users",
+          "Different Data Models",
+          "Comparison of Various Database Models",
+          "Protection",
+          "Security"
+        ]
+      },
+      {
+        "unitNumber": 2,
+        "title": "Entity Relationship Model",
+        "topics": [
+          "Data Modeling using ER Model",
+          "Features of ER model",
+          "Entities",
+          "Attributes and Relationships",
+          "Constraints",
+          "Entity Sets",
+          "Attributes Sets",
+          "Conceptual Design using ER model",
+          "Design for Large Enterprises",
+          "Extended ER Model",
+          "and Translating ER Model into Tables"
+        ]
+      },
+      {
+        "unitNumber": 3,
+        "title": "Relational Data Model and Query Language",
+        "topics": [
+          "RDBMS Concepts",
+          "Characteristics",
+          "Schema",
+          "Constraints",
+          "Relational Algebra",
+          "Relational Calculus",
+          "Domain and Tuple Calculus",
+          "A Relational Database Language",
+          "Creation and Basic Query Structure",
+          "Basic Operations",
+          "Aggregate",
+          "Grouping",
+          "Having Clause",
+          "Exist",
+          "Join",
+          "Division Operation",
+          "SQL Completeness",
+          "Nested Subqueries",
+          "Query Optimization",
+          "Views and Triggers"
+        ]
+      },
+      {
+        "unitNumber": 4,
+        "title": "Relational Database Design",
+        "topics": [
+          "Database Design Concept",
+          "Functional Dependencies",
+          "Dependency Preserving",
+          "Decomposition",
+          "Lossless Join",
+          "Problems with Null Valued",
+          "Dangling Tuples",
+          "Normalization for Relational Databases",
+          "Database Normalization: 1NF",
+          "BCNF",
+          "Multivalued Dependency",
+          "Join Dependency"
+        ]
+      },
+      {
+        "unitNumber": 5,
+        "title": "Concurrent Operations on Databases",
+        "topics": [
+          "Concepts of Transaction Processing",
+          "Schedule",
+          "Transaction Failure",
+          "Recovery",
+          "Concurrency Control",
+          "Locking Based Protocols"
+        ]
+      },
+      {
+        "unitNumber": 6,
+        "title": "File Organizations and Indexing",
+        "topics": [
+          "File Organizations Techniques",
+          "Primary Secondary Index Structures",
+          "Various Index Structures",
+          "Hash-based Indexing",
+          "Dynamic Hashing Techniques",
+          "Multi-level Indexes",
+          "and B+ Trees"
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 3,
+    "code": "MCA-3002",
+    "name": "Data Analytics",
+    "credits": 4,
+    "referenceBooks": [
+      "John D. Kelleher, Brian Mac Namee, Aoife D'Arcy, Fundamentals of Machine",
+      "Learning for Predictive Data Analytics, MIT Press,2nd Edition 2020.",
+      "G. James, D. Witten, T. Hastie, R. Tibshirani, An introduction to statistical learning",
+      "with applications, Springer, 2013."
+    ],
+    "units": [
+      {
+        "unitNumber": 1,
+        "title": "Introduction to data science, exploratory data analysis, Introduction to machine learning,",
+        "topics": [
+          "decision trees",
+          "Types of Big Data",
+          "Design goals of Big Data platforms",
+          "and where in the systems landscape these platforms fall"
+        ]
+      },
+      {
+        "unitNumber": 2,
+        "title": "Classification",
+        "topics": [
+          "Ensemble methods: random forests",
+          "Introduction to probability Models",
+          "Naive Bayes",
+          "logistic regression",
+          "Feature engineering and selection",
+          "K- means Clustering",
+          "Hierarchical clustering",
+          "Distributed programming models for Big Data",
+          "including Map Reduce",
+          "Stream processing and Graph processing"
+        ]
+      },
+      {
+        "unitNumber": 3,
+        "title": "Dimensionality Reduction",
+        "topics": [
+          "PCA and SVD",
+          "Text mining and information retrieval",
+          "Network analysis",
+          "Recommender systems",
+          "Relational databases",
+          "Big data storage and retrieval",
+          "Graph DB"
+        ]
+      },
+      {
+        "unitNumber": 4,
+        "title": "Big Data Distributed Computing",
+        "topics": [
+          "Map reduce",
+          "Spark RDD",
+          "Hive",
+          "Hbase",
+          "Advanced neural networks and deep learning"
+        ]
+      },
+      {
+        "unitNumber": 5,
+        "title": "Design and Development",
+        "topics": [
+          "Designing of Big Data platforms and their optimizations on commodity clusters and Clouds",
+          "Scaling data Science algorithms and analytics using Big Data platforms"
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 3,
+    "code": "MCA-3003",
+    "name": "Formal Languages and Automata Theory",
+    "credits": 4,
+    "referenceBooks": [
+      "J. E. Hopcroft, Introduction",
+      "Computation. India: Pearson Education, 2008.",
+      "J. C. Martin, Introduction",
+      "Computation. Colombia: McGraw-Hill, 2003."
+    ],
+    "units": [
+      {
+        "unitNumber": 1,
+        "title": "Introduction to Theory of Computation",
+        "topics": [
+          "Overview of Formal Languages",
+          "Alphabets",
+          "Automata and Their Significance",
+          "Historical Development and Key Contributors in the field"
+        ]
+      },
+      {
+        "unitNumber": 2,
+        "title": "Finite Automata and Regular Languages",
+        "topics": [
+          "Definitions and types of Finite State Machine",
+          "Transition Graphs",
+          "Regular Grammar",
+          "Convert Regular Expression to NDFA",
+          "Convert NDFA to DFA",
+          "Minimization of DFA",
+          "Moore machine and Mealy Machine",
+          "Conversion of Moore Machine to Mealy Machine & Vice-Versa",
+          "Conversion of DFA to Regular Expression",
+          "Pumping Lemma",
+          "Properties and Limitations of Finite State Machine",
+          "Application of Finite Automata"
+        ]
+      },
+      {
+        "unitNumber": 3,
+        "title": "Context-Free Grammars and Pushdown Automata",
+        "topics": [
+          "Derivation Tree and Ambiguity",
+          "Unambiguous CFG for algebraic expressions",
+          "Chomsky and Greibach Normal form",
+          "Properties of Context Free Grammar",
+          "Application of Context Free Grammars",
+          "CKY Algorithm",
+          "Decidable Properties of Context Free Grammar",
+          "Pumping Lemma for Context free Grammar",
+          "Pushdown Automata",
+          "Design of Deterministic and Non-Deterministic Push-Down Automata",
+          "PDA to CFG and Vice Versa"
+        ]
+      },
+      {
+        "unitNumber": 4,
+        "title": "Turing Machines and Computability",
+        "topics": [
+          "Definitions of Turing Machines",
+          "Computable Languages and Functions",
+          "Techniques for Turing Machine Construction",
+          "Multi Head and Multi Tape Turing Machines",
+          "The Halting Problem",
+          "Partial Solvability",
+          "Problems in Turing Machines",
+          "Chomsky Hierarchy of Languages"
+        ]
+      },
+      {
+        "unitNumber": 5,
+        "title": "Unsolvable Problems",
+        "topics": [
+          "Computable Functions",
+          "Recursive and Recursively Enumerable Languages",
+          "Universal Turing Machine",
+          "Measuring and Classifying Complexity",
+          "Tractable and Intractable Problems",
+          "Tractable and Possibly Intractable Problems",
+          "P and NP Completeness",
+          "Polynomial Time Reductions",
+          "NP-Complete Problems from Other Domains",
+          "Graphs",
+          "Clique",
+          "Vertex Cover",
+          "Independent Sets",
+          "Hamiltonian Cycle",
+          "Number Problem",
+          "Set Cover",
+          "Cook’s Theorem"
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 3,
+    "code": "MCA-3004",
+    "name": "Digital Image Processing",
+    "credits": 4,
+    "referenceBooks": [
+      "Rafael C. Gonzalez & Richard E. Woods, Digital Image Processing, 4th edition,",
+      "Pearson Education, New York, 2018.",
+      "Tian-Xiao He, Wavelet Analysis and Multiresolution Methods (Lecture Notes in Pure",
+      "and Applied Mathematics Book 212), CRC Press; 1st edition, 2021."
+    ],
+    "units": [
+      {
+        "unitNumber": 1,
+        "title": "Introduction to Image Processing Systems",
+        "topics": [
+          "Origin and examples",
+          "Basic image processing steps and components",
+          "Elements of visual perception",
+          "Image sensing and acquisition",
+          "Sampling and quantization",
+          "Relationship between pixels",
+          "Image operations like arithmetic",
+          "logical",
+          "and geometrical operation"
+        ]
+      },
+      {
+        "unitNumber": 2,
+        "title": "Image Enhancement in Spatial Domain",
+        "topics": [
+          "Basic intensity transformation functions",
+          "Point processing",
+          "Neighborhood processing",
+          "Histogram equalization and specification",
+          "Spatial filtering",
+          "Smoothing filtering",
+          "Sharpening filtering"
+        ]
+      },
+      {
+        "unitNumber": 3,
+        "title": "Image Enhancement in Frequency Domain",
+        "topics": [
+          "Image Transforms",
+          "Low pass frequency domain filter",
+          "High pass frequency domain filters",
+          "Homomorphic filtering",
+          "Fourier Transform with its limitations",
+          "Wavelets with its properties",
+          "Discrete Wavelet Transform",
+          "Advanced Wavelet Transforms"
+        ]
+      },
+      {
+        "unitNumber": 4,
+        "title": "Image Segmentation",
+        "topics": [
+          "Detection of discontinuation by point detection",
+          "line detection",
+          "edge detection",
+          "Edge linking and boundary detection",
+          "Local analysis",
+          "global by graph",
+          "Theoretic techniques",
+          "Thresh-holding"
+        ]
+      },
+      {
+        "unitNumber": 5,
+        "title": "Miscellaneous",
+        "topics": [
+          "Morphological image processing",
+          "Basic morphological algorithms",
+          "dilation",
+          "erosion",
+          "Image restoration",
+          "Image degradation models",
+          "Image Compression",
+          "Color image processing"
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 3,
+    "code": "MCA-3005",
+    "name": "Project Design",
+    "credits": 4,
+    "referenceBooks": [],
+    "units": []
+  },
+  {
+    "semester": 4,
+    "code": "MCA-4001",
+    "name": "Artificial Intelligence and Machine Learning",
+    "credits": 4,
+    "referenceBooks": [
+      "S. Russell, P. Norvig,Artificial Intelligence: A Modern Approach, Prentice Hall, Third",
+      "Edition, 2021.",
+      "List of Reference Books",
+      "E. Rich, K. Knight, Shivashankar B Nair, Artificial Intelligence, McGraw Hill, 3rd"
+    ],
+    "units": [
+      {
+        "unitNumber": 1,
+        "title": "Introduction and Basics of AI and Machine Learning",
+        "topics": [
+          "Overview of AI: its history",
+          "and its impact on society",
+          "AI vs",
+          "Human Intelligence",
+          "AI subfields (e.g., robotics, natural language processing)",
+          "and ethics in AI",
+          "Machine Learning Fundamentals",
+          "Introduction to machine learning",
+          "supervised vs",
+          "unsupervised learning",
+          "and the machine learning pipeline"
+        ]
+      },
+      {
+        "unitNumber": 2,
+        "title": "Foundations of Data Preprocessing, Regression, and Model Evaluation",
+        "topics": [
+          "Foundations of Data Preprocessing",
+          "Regression",
+          "and Model Evaluation",
+          "Data preprocessing",
+          "feature engineering",
+          "Linear Regression and Classification",
+          "Linear regression",
+          "cost functions",
+          "and gradient descent",
+          "Logistic regression",
+          "binary and multi-class classification",
+          "and evaluation metrics"
+        ]
+      },
+      {
+        "unitNumber": 3,
+        "title": "Supervised and Unsupervised Learning",
+        "topics": [
+          "Decision trees",
+          "random forests",
+          "and ensemble methods",
+          "Support vector machines (SVM)",
+          "k-nearest neighbors (KNN)",
+          "and overfitting",
+          "Clustering algorithms (k-means, hierarchical)",
+          "and dimensionality reduction (PCA)",
+          "Association rule mining",
+          "frequent item sets",
+          "and outlier detection"
+        ]
+      },
+      {
+        "unitNumber": 4,
+        "title": "Introduction to Neural Networks",
+        "topics": [
+          "The basics of neural networks",
+          "activation functions",
+          "and forward propagation",
+          "Backpropagation",
+          "gradient descent for neural networks",
+          "and deep learning frameworks"
+        ]
+      },
+      {
+        "unitNumber": 5,
+        "title": "Deep Learning, Practical Applications, and Future Trends",
+        "topics": [
+          "Convolutional neural networks (CNNs) for image analysis",
+          "Recurrent neural networks (RNNs) for sequential data and long short-term memory (LSTM)",
+          "Practical applications of AI and ML in industries such as healthcare",
+          "finance",
+          "and autonomous vehicles",
+          "Current and future trends in AI"
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 4,
+    "code": "MCA-4002",
+    "name": "Computer Networks",
+    "credits": 4,
+    "referenceBooks": [
+      "A. S. Tanenbaum, N. Feamster, D. J. Wetherall, Computer Networks, 6th edition, Pearson",
+      "Education, April 2021.",
+      "Forouzan, Behrouz A.., Fegan, Sophia Chung. Data Communications and Networking",
+      "(McGraw-Hill"
+    ],
+    "units": [
+      {
+        "unitNumber": 1,
+        "title": "Physical Layer",
+        "topics": [
+          "Network hardware",
+          "Network software",
+          "TCP/IP Reference models",
+          "Example Networks: ARPANET",
+          "Internet",
+          "Guided Transmission media: Twisted pairs",
+          "Coaxial cable",
+          "Fiber optics",
+          "Wireless transmission"
+        ]
+      },
+      {
+        "unitNumber": 2,
+        "title": "Data-Link Layer",
+        "topics": [
+          "Design Issues",
+          "Framing",
+          "Error Detection and Correction",
+          "FEC Vs Retransmission",
+          "Encoding and Decoding Techniques",
+          "Elementary data link protocols: Noisy and Noiseless Channels",
+          "Medium Access sublayer: Channel Allocation Problem",
+          "Multiple Access Protocols: ALOHA",
+          "Carrier Sense Multiple Access Protocols",
+          "Collision Free Protocols",
+          "Wireless LANs",
+          "Data Link Layer Switching"
+        ]
+      },
+      {
+        "unitNumber": 3,
+        "title": "Network Layer",
+        "topics": [
+          "Design Issues",
+          "IP Addressing: Subnetting and Supernetting",
+          "Routing Algorithms: Shortest Path Routing",
+          "Flooding",
+          "Hierarchical Routing",
+          "Broadcast",
+          "Multicast",
+          "Distance Vector Routing",
+          "Congestion Control Algorithms",
+          "Quality of Service",
+          "Internetworking"
+        ]
+      },
+      {
+        "unitNumber": 4,
+        "title": "Transport Layer",
+        "topics": [
+          "Transport Services",
+          "Elements of Transport Protocols",
+          "Connection Management",
+          "TCP and UDP Protocols",
+          "Multiplexing",
+          "Flow Control and Retransmission",
+          "Window Management",
+          "TCP Congestion Control",
+          "Quality of service"
+        ]
+      },
+      {
+        "unitNumber": 5,
+        "title": "Application Layer",
+        "topics": [
+          "Domain Name System",
+          "SNMP",
+          "Electronic Mail",
+          "the World Wide Web",
+          "HTTP",
+          "Streaming Audio and Video",
+          "File Transfer Protocol",
+          "Remote Login",
+          "Network Management",
+          "Data Compression",
+          "Cryptography: Fundamentals"
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 4,
+    "code": "MCA- 4003",
+    "name": "Data Warehousing and Data Mining",
+    "credits": 4,
+    "referenceBooks": [
+      "Han, Jiawei., Pei, Jian., Tong, Hanghang. Data Mining: Concepts and Techniques.",
+      "Netherlands: Elsevier Science, 2022.",
+      "A.Berson, S. J. Smith. Data warehousing, data mining, and OLAP. McGraw-Hill, Inc,",
+      "638 Pages, ISBN: 978-0070587410, 2017."
+    ],
+    "units": [
+      {
+        "unitNumber": 1,
+        "title": "Introduction",
+        "topics": [
+          "Data Mining Concepts",
+          "Input",
+          "Instances",
+          "Attributes and Output",
+          "Knowledge Representation",
+          "Data Objects and Attribute Types",
+          "Basic Statistical Descriptions of Data",
+          "Data Visualization",
+          "Measuring Data Similarity and Dissimilarity",
+          "Data Preparation: Data Cleaning",
+          "Data Integration & Transformation",
+          "Data Reduction",
+          "Data Discretization and Concept hierarchy generation"
+        ]
+      },
+      {
+        "unitNumber": 2,
+        "title": "Mining Association Rules",
+        "topics": [
+          "Associations",
+          "Maximal Frequent & Closed Frequent item sets",
+          "Covering Algorithms & Association Rules",
+          "Linear Models & Instance-Based Learning",
+          "Mining Association Rules from Transactional databases",
+          "Mining Association Rules from Relational databases & Warehouses",
+          "Correlation analysis & Constraint based Association Mining"
+        ]
+      },
+      {
+        "unitNumber": 3,
+        "title": "Classification and Prediction",
+        "topics": [
+          "Basic Concepts",
+          "Supervised Learning Framework",
+          "concepts & hypothesis",
+          "Training & Learning",
+          "Issues regarding Classification & Prediction",
+          "Classification by Decision Tree induction",
+          "Bayesian classification",
+          "Classification by Back Propagation",
+          "k-Nearest Neighbor Classifiers",
+          "Genetic algorithms",
+          "Rough Set & Fuzzy Set approaches"
+        ]
+      },
+      {
+        "unitNumber": 4,
+        "title": "Cluster Analysis",
+        "topics": [
+          "Types of data in Clustering Analysis",
+          "Categorization of Major Clustering methods",
+          "Hierarchical methods",
+          "Density-based methods",
+          "Grid-based methods",
+          "Model-based Clustering methods"
+        ]
+      },
+      {
+        "unitNumber": 5,
+        "title": "Data Warehouse Basic Concepts",
+        "topics": [
+          "Data Cube and OLAP",
+          "Typical OLAP Operations",
+          "Data Warehouse Design and Usage: OLAP Servers",
+          "ROLAP",
+          "MOLAP",
+          "HOLAP",
+          "Data Mining interface",
+          "Security",
+          "Backup and Recovery",
+          "Tuning Data Warehouse",
+          "Testing Data Warehouse",
+          "Warehousing applications and Recent Trends: Types of Warehousing Applications",
+          "Web Mining",
+          "Spatial Mining and Temporal Mining"
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 4,
+    "code": "MCA-4004",
+    "name": "Project Implementation",
+    "credits": 4,
+    "referenceBooks": [],
+    "units": []
+  },
+  {
+    "semester": 5,
+    "code": "MCA-5001",
+    "name": "Cloud Computing",
+    "credits": 4,
+    "referenceBooks": [
+      "R. Puttini, T. Erl, Zaigham Mahmood, Cloud Computing: Concepts, Technology &",
+      "Architecture, Pearson, 2013.",
+      "T. Velte, A. Velte, R. Elsenpeter, Cloud Computing A Practical Approach , McGraw",
+      "Hill Education, 2017"
+    ],
+    "units": [
+      {
+        "unitNumber": 1,
+        "title": "Introduction to Centralized and Distributed Computing",
+        "topics": [
+          "Overview of Computing",
+          "Cluster computing",
+          "Grid computing",
+          "Technologies for Network based systems- System models for Distributed and Cloud Computing- Software environmen"
+        ]
+      },
+      {
+        "unitNumber": 2,
+        "title": "Introduction to Cloud Computing",
+        "topics": [
+          "Cloud issues and challenges",
+          "Properties",
+          "Characteristics",
+          "Service models",
+          "Deployment models",
+          "Cloud resources: Network and API",
+          "Virtual and Physical computational resources",
+          "Data-storage",
+          "Virtualization concepts - Types of Virtualization",
+          "Introduction to Various Hypervisors",
+          "High Availability (HA)",
+          "Disaster Recovery (DR) using Virtualization",
+          "Moving VMs"
+        ]
+      },
+      {
+        "unitNumber": 3,
+        "title": "Service Models",
+        "topics": [
+          "Infrastructure as a Service (IaaS)",
+          "Resource Virtualization",
+          "Server",
+          "Storage",
+          "Network Case studies",
+          "Platform as a Service (PaaS)",
+          "Cloud platform & Management",
+          "Computation",
+          "Case studies",
+          "Software as a Service (SaaS)",
+          "Web services",
+          "Web 2",
+          "Web OS",
+          "Anything as a service (XaaS)"
+        ]
+      },
+      {
+        "unitNumber": 4,
+        "title": "Cloud Programming and Software Environments",
+        "topics": [
+          "Parallel and Distributed Programming paradigms",
+          "Programming on Amazon AWS and Microsoft Azure",
+          "Programming support of Google App Engine",
+          "Emerging Cloud software Environment"
+        ]
+      },
+      {
+        "unitNumber": 5,
+        "title": "Cloud Access",
+        "topics": [
+          "authentication",
+          "authorization and accounting - Cloud Provenance and meta-data",
+          "Cloud Reliability and fault-tolerance",
+          "Cloud Security",
+          "privacy",
+          "policy and compliance- Cloud federation",
+          "interoperability and standards"
+        ]
+      },
+      {
+        "unitNumber": 6,
+        "title": "Use Cases",
+        "topics": [
+          "Azure features use cases",
+          "Google cloud services (GCP) Features Use cases",
+          "AWS features use cases"
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 5,
+    "code": "MCA-5002",
+    "name": "Deep Learning",
+    "credits": 4,
+    "referenceBooks": [
+      "Ian Goodfellow, Yoshua Bengio and Aaron Courville, Deep Learning, MIT Press, 2023.",
+      "Liu, Yuxi (Hayden), and Mehta, Saransh. Hands-On Deep Learning Architectures with",
+      "Python: Create Deep Neural Networks to Solve Computational Problems Using",
+      "TensorFlow and Keras. India, Packt Publishing, 2019."
+    ],
+    "units": [
+      {
+        "unitNumber": 1,
+        "title": "Introduction to Deep Learning",
+        "topics": [
+          "Basics of Deep Learning",
+          "Performance Measures",
+          "Decision Surfaces",
+          "Bayesian Learning",
+          "Linear Classifiers and Machines",
+          "Hinge Loss",
+          "Optimization Techniques",
+          "Gradient Descent",
+          "Batch Optimization"
+        ]
+      },
+      {
+        "unitNumber": 2,
+        "title": "Basics of Neural Networks",
+        "topics": [
+          "Introduction to Neural Network",
+          "Overview and representation of Neural Network",
+          "Activation Function",
+          "Perceptrons and their limitations",
+          "Multilayer network",
+          "Feed-forward Neural Networks",
+          "Back Propagation learning",
+          "Recurrent Neural Networks",
+          "Artificial Neural Networks"
+        ]
+      },
+      {
+        "unitNumber": 3,
+        "title": "Convolution Neural Networks",
+        "topics": [
+          "Convolutional Neural Network",
+          "Building blocks of CNN",
+          "Unsupervised Learning with Deep Network",
+          "Parameter Initialization",
+          "Regularization to CNN",
+          "Optimizer selection",
+          "Recent advancement in CNN Architectures",
+          "Applications areas of CNNs",
+          "Transfer Learning"
+        ]
+      },
+      {
+        "unitNumber": 4,
+        "title": "Recent Trends in Deep Learning",
+        "topics": [
+          "AlexNet",
+          "VGGNet",
+          "GoogLeNet",
+          "ResNet",
+          "DenseNet",
+          "Image Denoising",
+          "Classical Supervised Tasks with Deep Learning",
+          "Semantic Segmentation",
+          "Object Detection"
+        ]
+      },
+      {
+        "unitNumber": 5,
+        "title": "Enhanced Deep Learning Models",
+        "topics": [
+          "Variational Autoencoder",
+          "Generative Adversarial Network Revisiting Gradient Descent",
+          "Momentum Optimizer",
+          "RMSProp",
+          "Adam"
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 5,
+    "code": "MCA-5003",
+    "name": "Project Dissertation",
+    "credits": 4,
+    "referenceBooks": [],
+    "units": []
+  },
+  {
+    "semester": 6,
+    "code": "MCA-6001",
+    "name": "Industrial Internship / R&D Project",
+    "credits": 4,
+    "referenceBooks": [],
+    "units": [
+      {
+        "unitNumber": 1,
+        "title": "Course Content & Lab Exercises",
+        "topics": [
+          "Industrial Internship As per the regulations",
+          "the student should undergo industrial internship for a period of six months after 5th semester",
+          "Before proceeding on Industrial Internship",
+          "students must seek instructions from the Training & Placement officer or the Faculty coordinator",
+          "who is the in- charge of Industrial Training",
+          "The student is responsible to ensure that all matters relating to the Industrial Training Programme are conduc",
+          "conscientious",
+          "trustworthy and committed manner",
+          "A) Before Industrial Training (i)To apply for a suitable Industrial Training",
+          "submit an application form (available on website) through the Training and Placement Officer and faculty Coord"
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 3,
+    "code": "MCA-3101",
+    "name": "Digital Marketing",
+    "credits": 4,
+    "referenceBooks": [
+      "Chaffey, Dave, and Paul Russell Smith. Digital marketing excellence: planning,",
+      "optimizing and integrating online marketing. Taylor & Francis, 2022.",
+      "Big Book of Digital Marketing, Publisher: Digital Firefly Marketing, 2014.",
+      "J. Francesca, H. Durham.Fifty Shades of Digital Marketing, 2019."
+    ],
+    "units": [
+      {
+        "unitNumber": 1,
+        "title": "Introduction to Digital Marketing",
+        "topics": [
+          "Digital Marketing",
+          "Differences from Traditional Marketing",
+          "Return of Investments on Digital Marketing vs",
+          "Traditional Marketing",
+          "E Commerce",
+          "Tools used for successful marketing",
+          "SWOT Analysis of Business for Digital Marketing",
+          "Meaning of Blogs",
+          "Websites",
+          "Portal and Their Differences",
+          "Visibility",
+          "Visitor Engagement",
+          "Conversion Process",
+          "Retention",
+          "Performance Evaluation"
+        ]
+      },
+      {
+        "unitNumber": 2,
+        "title": "Search Engine Optimization (SEO)",
+        "topics": [
+          "On page Optimization Techniques",
+          "Off Page Optimization Techniques",
+          "Preparing Reports",
+          "Creating Search Campaigns",
+          "Creating Display Campaigns",
+          "Social Media Optimization (SMO): Introduction to Social Media Marketing",
+          "Advanced Facebook Marketing"
+        ]
+      },
+      {
+        "unitNumber": 3,
+        "title": "Wordpress Blog Creation",
+        "topics": [
+          "Twitter Marketing",
+          "Linkedln Marketing",
+          "Instagram Marketing",
+          "Social media Analytical Tools",
+          "Search Engine Marketing: Meaning and Use of Search Engine Marketing",
+          "Tools used: Pay Per Click",
+          "Google Adwords",
+          "Display Advertising Techniques",
+          "Report Generation"
+        ]
+      },
+      {
+        "unitNumber": 4,
+        "title": "Website Traffic Analysis",
+        "topics": [
+          "Affiliate Marketing and Ad Designing: Google Analytics",
+          "Online Reputation Management",
+          "EMail Marketing",
+          "Affiliate Marketing",
+          "Understanding Ad Words Algorithm",
+          "Advertisement Designing"
+        ]
+      },
+      {
+        "unitNumber": 5,
+        "title": "AdWords Editor",
+        "topics": [
+          "AdWords Editor",
+          "Creating optimized campaigns",
+          "Understanding AdWords",
+          "Editor options",
+          "Easy optimization of accounts",
+          "Analysis of accounts using AdWords Editor",
+          "AdWords Editor shortcuts",
+          "Analyzing existing accounts",
+          "Exporting accounts into different formats",
+          "Getting Your Company Ready for Social Media: Content Management",
+          "Scheduling & Creating content",
+          "Managing content programs",
+          "Trademark Implications",
+          "Working with Tumblr Influencers: Who are they? How to find them",
+          "How to use them to benefit your brand"
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 3,
+    "code": "MCA-3102",
+    "name": "Digital Forensics and Cyber Law",
+    "credits": 4,
+    "referenceBooks": [
+      "Thomas J. Holt, Adam M. Bossler, Kathryn C. Seigfried-Spellar, Cybercrime and",
+      "Digital Forensics: An Introduction, Routledge 2022.",
+      "Marjie T Britz, Computer Forensics and Cyber Crime: An Introduction, 4th Edition,",
+      "Pearson Education India, 2022."
+    ],
+    "units": [
+      {
+        "unitNumber": 1,
+        "title": "Introduction to Digital Forensics",
+        "topics": [
+          "Digital forensics fundamentals",
+          "Use of Computer Forensics",
+          "Benefits of Professional Forensics Methodology",
+          "Steps Taken by Computer Forensics Specialists",
+          "Case Studies",
+          "Types of Computer Forensics Technology",
+          "Military",
+          "Law Enforcement",
+          "Business",
+          "Specialized Forensics Techniques",
+          "Protecting Data from Being Compromised",
+          "Internet Tracing Methods"
+        ]
+      },
+      {
+        "unitNumber": 2,
+        "title": "Digital Forensics Systems and Services",
+        "topics": [
+          "Types of Computer Forensics Systems: Firewall and IDS Security Systems",
+          "Storage Area Network Security Systems",
+          "Instant Messaging (IM) Security Systems",
+          "Biometric Security Systems",
+          "Computer Forensics Services",
+          "Cyber Detectives",
+          "Fighting Cyber Crime with Risk Management Techniques",
+          "Computer Forensics Investigative Services",
+          "Forensic Process Improvement"
+        ]
+      },
+      {
+        "unitNumber": 3,
+        "title": "Digital Forensics Evidence and Capture",
+        "topics": [
+          "Data Recovery",
+          "Data Recovery Solution",
+          "Hiding and Recovering Hidden Data",
+          "Evidence Collection and Data Seizure",
+          "Types of Evidence",
+          "The Rules of Evidence",
+          "Volatile Evidence"
+        ]
+      },
+      {
+        "unitNumber": 4,
+        "title": "Data Preservation and Forensics Analysis",
+        "topics": [
+          "Duplication and Preservation of Digital Evidence",
+          "Preserving the Digital Crime Scene",
+          "Computer Evidence Processing Steps",
+          "Legal Aspects of Collecting and Preserving Evidence",
+          "Computer Image Verification and Authentication",
+          "Computer Forensics Analysis",
+          "Discovery of Electronic Evidence",
+          "Identification of Data",
+          "Reconstructing Past Events",
+          "Disk and file system analysis"
+        ]
+      },
+      {
+        "unitNumber": 5,
+        "title": "Network, Operating System Forensic",
+        "topics": [
+          "Network forensics",
+          "Investigation on virtual network and Email",
+          "Email Tracing Internet Fraud",
+          "Internet Artifacts - Damaging Computer Evidence - System Testing - Operating System Artifacts: Windows System ",
+          "Linux System Artifacts"
+        ]
+      },
+      {
+        "unitNumber": 6,
+        "title": "Need for a Cyber Act",
+        "topics": [
+          "Information Technology Act",
+          "Scope and further Development",
+          "Information Technology Act (Amendment)",
+          "coverage of Cyber Security and Cyber Crime Indian cyber-Laws vs",
+          "cyber laws of U",
+          "similarities",
+          "scope and coverage",
+          "Effectiveness"
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 3,
+    "code": "MCA - 3103",
+    "name": "Real Time System",
+    "credits": 4,
+    "referenceBooks": [
+      "Amos, Brian. Hands-On RTOS with Microcontrollers: Building real-time embedded",
+      "systems using FreeRTOS, STM32 MCUs, and SEGGER debug tools. Packt Publishing",
+      "A.Phillip Laplante,Real-Time Systems Design and Analysis, 4th edition, Wiley, 2011.",
+      "M. K Albert. Cheng, Real-Time Systems: Scheduling, Analysis, and Verification, 1st"
+    ],
+    "units": [
+      {
+        "unitNumber": 1,
+        "title": "Introduction",
+        "topics": [
+          "Real Time System Characteristics",
+          "Issues in Real Time Computing",
+          "Structure of a Real Time System",
+          "Task classes",
+          "Performance Measures for Real time Systems",
+          "Task Assignment and Scheduling",
+          "Cyclic Scheduler",
+          "Event – Driven Scheduling",
+          "Rate Monotonic Scheduler",
+          "RMA Scheduling",
+          "Classical uniprocessor scheduling algorithms"
+        ]
+      },
+      {
+        "unitNumber": 2,
+        "title": "RM algorithm with Different Cases-Priority ceiling precedence constraints- using",
+        "topics": [
+          "RM algorithm with Different Cases-Priority ceiling precedence constraints- using of primary and alternative ta",
+          "Deadline Monotonic Scheduling and Other Issues",
+          "Resource Sharing Among Real-Time Tasks"
+        ]
+      },
+      {
+        "unitNumber": 3,
+        "title": "Real Time Task Scheduling on Multiprocessors and Distributed Systems, Clock Sync",
+        "topics": [
+          "Real Time Task Scheduling on Multiprocessors and Distributed Systems",
+          "Clock Synchronization in Distributed Real-Time Systems",
+          "A Few Basic Issues in Real-Time Operating Systems"
+        ]
+      },
+      {
+        "unitNumber": 4,
+        "title": "Real Time Databases",
+        "topics": [
+          "Real time Vs General purpose databases",
+          "Main Memory Databases",
+          "Transaction priorities",
+          "Transaction Aborts",
+          "Concurrency control issues",
+          "Disk Scheduling Algorithms",
+          "two phase Approach to improve Predictability",
+          "Maintaining Serialization Consistency",
+          "Databases for Hard Real Time System"
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 4,
+    "code": "MCA-3104",
+    "name": "Unix and Shell Programming",
+    "credits": 4,
+    "referenceBooks": [
+      "S. Das,Unix Concept & Application, TMH,4th Edition,2017.",
+      "B.A. Forouzan, Unix & Shell Programming, Cengage Learning, 2004.",
+      "V. Murthy, Introduction to Unix &Shell, Pearson Edu, 2005.",
+      "Sarwar, Syed Mansoor, and Robert M. Koretsky. UNIX: the textbook. CRC Press, 2016."
+    ],
+    "units": [
+      {
+        "unitNumber": 1,
+        "title": "Overview of UNIX",
+        "topics": [
+          "Introduction of UNIX Operating System",
+          "Architecture",
+          "Kernel & Shell",
+          "Installation Process",
+          "Features",
+          "Internal And External Commands",
+          "Basic Commands: cal",
+          "date",
+          "echo",
+          "script",
+          "passwd",
+          "PATH",
+          "uname",
+          "mkdir",
+          "rmdir etc",
+          "Command Structure",
+          "Shell Script & Shell Programming"
+        ]
+      },
+      {
+        "unitNumber": 2,
+        "title": "File System",
+        "topics": [
+          "Definition of File System",
+          "Boot Block",
+          "Super Block",
+          "Inode",
+          "File creations and its related commands cat",
+          "more",
+          "file",
+          "comm",
+          "diff",
+          "Zipping & unzipping files",
+          "gzip",
+          "mount",
+          "umount",
+          "The vi editor",
+          "File Permissions with chgrp & chmod",
+          "Process Control: Viewing a Process",
+          "Command to display Process",
+          "Process Attributes",
+          "Process States",
+          "Process Fields",
+          "ps Commands options",
+          "Handling Jobs",
+          "Foreground & Background Jobs"
+        ]
+      },
+      {
+        "unitNumber": 3,
+        "title": "Redirection & Pipes",
+        "topics": [
+          "Standard I/O Streams",
+          "Redirection & Pipes",
+          "Command Execution",
+          "Command-Line Editing",
+          "Quotes",
+          "Filters: Filters",
+          "Concatenating",
+          "Beginning and End of files",
+          "Cut and Paste",
+          "Sorting",
+          "Translating Characters",
+          "Ordering a File",
+          "Regular Expressions: Atoms",
+          "operators",
+          "grep",
+          "awk etc"
+        ]
+      },
+      {
+        "unitNumber": 4,
+        "title": "Shell Scripting",
+        "topics": [
+          "Introduction to Shell",
+          "Types of Shell",
+          "C shell features",
+          "writing first script writing script",
+          "Executing & Debugging script",
+          "Shell Programming: Shell variables",
+          "Output",
+          "Input",
+          "exit Status of a Command",
+          "Branching Control Structures",
+          "Loop-Control Structure",
+          "and Continue and break Statements",
+          "Expressions",
+          "Command Substitution",
+          "Command Line Arguments and Functions"
+        ]
+      },
+      {
+        "unitNumber": 5,
+        "title": "Unix System Administration",
+        "topics": [
+          "Adding and removing users",
+          "User accounting",
+          "Adding and removing hardware",
+          "Performing backups and restore",
+          "Disk space management",
+          "Unix system administration: Configuring the kernel",
+          "Network management in Unix",
+          "Performance analysis",
+          "Unix Desktop",
+          "Installation of Unix/Linux system – Unix/Linux Installation requirement",
+          "complete Procedure steps",
+          "Partitioning the Hard drive",
+          "System startup and shut-down process",
+          "init and run levels",
+          "File system mounting",
+          "lpstat",
+          "backup strategy",
+          "installing software on Unix/Linux"
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 4,
+    "code": "MCA-4101",
+    "name": "Agile Software Development",
+    "credits": 4,
+    "referenceBooks": [
+      "Caldwell, Greg. Agile Project Management: The Complete Guide for Beginners to",
+      "Scrum, Agile Project Management, and Software Development. Vol. 6. Alakai",
+      "Publishing LLC, 2021.",
+      "D.J. Anderson, E. Schragenheim, Agile Management for Software Engineering:"
+    ],
+    "units": [
+      {
+        "unitNumber": 1,
+        "title": "Agile Methodology",
+        "topics": [
+          "Theories for Agile Management",
+          "Agile Software Development",
+          "Traditional Model vs",
+          "Agile Model",
+          "Classification of Agile Methods",
+          "Agile Manifesto and Principles",
+          "Agile Project Management",
+          "Agile Team Interactions",
+          "Ethics in Agile Teams",
+          "Agility in Design",
+          "Testing",
+          "Agile Documentations",
+          "Agile Drivers",
+          "Capabilities and Values"
+        ]
+      },
+      {
+        "unitNumber": 2,
+        "title": "Agile Processes",
+        "topics": [
+          "Lean Production",
+          "SCRUM",
+          "Crystal",
+          "Feature Driven Development- Adaptive Software Development",
+          "Extreme Programming: Method Overview",
+          "Lifecycle",
+          "Work Products",
+          "Roles and Practices"
+        ]
+      },
+      {
+        "unitNumber": 3,
+        "title": "Agility and Knowledge Management",
+        "topics": [
+          "Agile Information Systems",
+          "Agile Decision Making",
+          "Earls Schools of KM",
+          "Institutional Knowledge Evolution Cycle",
+          "Development",
+          "Acquisition",
+          "Refinement",
+          "Distribution",
+          "Deployment",
+          "leveraging",
+          "KM in Software Engineering",
+          "Managing Software Knowledge",
+          "Challenges of Migrating to Agile Methodologies",
+          "Agile Knowledge Sharing",
+          "Role of Story",
+          "Cards Story",
+          "Card Maturity Model (SMM)"
+        ]
+      },
+      {
+        "unitNumber": 4,
+        "title": "Agility and Requirements Engineering",
+        "topics": [
+          "Impact of Agile Processes in RE",
+          "Current Agile Practices",
+          "Variance",
+          "Overview of RE Using Agile",
+          "Managing Unstable Requirements",
+          "Requirements Elicitation",
+          "Agile Requirements Abstraction Model Requirements Management in Agile Environment",
+          "Agile Requirements Prioritization",
+          "Agile Requirements Modeling and Generation Concurrency in Agile Requirements Generation"
+        ]
+      },
+      {
+        "unitNumber": 5,
+        "title": "Agility and Quality Assurance",
+        "topics": [
+          "Agile Product Development",
+          "Agile Metrics",
+          "Feature Driven Development (FDD)",
+          "Financial and Production Metrics in FDD",
+          "Agile Approach to Quality Assurance",
+          "Test Driven Development",
+          "Agile Approach in Global Software Development"
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 4,
+    "code": "MCA-4102",
+    "name": "Soft Computing",
+    "credits": 4,
+    "referenceBooks": [
+      "T. J. Ross, Fuzzy Logic with Engineering Applications, Third Edition, Wiley India,",
+      "Z. H. J., Fuzzy Set Theory and its Applications, Springer International Edition, 2011.",
+      "List of Reference Books",
+      "D. E. Goldberg, Genetic Algorithms in Search, Optimization, and Machine Learning,"
+    ],
+    "units": [
+      {
+        "unitNumber": 1,
+        "title": "Introduction",
+        "topics": [
+          "Introduction of soft computing",
+          "soft computing vs",
+          "hard computing",
+          "various types of soft computing techniques",
+          "applications of soft computing",
+          "Neuron-Nerve structure and synapse",
+          "Artificial Neuron and its model",
+          "activation functions",
+          "Neural network architecture",
+          "single layer and multilayer feed-forward networks",
+          "McCulloch Pitts neuron model",
+          "perceptron model",
+          "MLP-back propagation learning methods",
+          "effect of learning rule coefficient"
+        ]
+      },
+      {
+        "unitNumber": 2,
+        "title": "Architecture",
+        "topics": [
+          "Counter propagation network",
+          "architecture",
+          "functioning & characteristics of counter",
+          "Propagation network - Hopfield/Recurrent network",
+          "configuration",
+          "stability constraints",
+          "associative memory",
+          "characteristics",
+          "limitations and applications",
+          "Hopfield v/s Boltzman machine",
+          "Adaptive Resonance Theory – Architecture",
+          "classifications",
+          "Implementation and training"
+        ]
+      },
+      {
+        "unitNumber": 3,
+        "title": "Fuzzy Systems",
+        "topics": [
+          "Different faces of imprecision",
+          "inexactness",
+          "Ambiguity",
+          "Undesirability",
+          "Fuzziness and certainty",
+          "Fuzzy sets and crisp sets",
+          "Intersections of Fuzzy sets",
+          "Union of Fuzzy sets",
+          "the complement of Fuzzy sets",
+          "Fuzzy reasoning",
+          "Linguistic variables",
+          "Fuzzy propositions",
+          "Fuzzy compositional rules of inference",
+          "Methods of decompositions and defuzzification"
+        ]
+      },
+      {
+        "unitNumber": 4,
+        "title": "Optimization Algorithm",
+        "topics": [
+          "Basic concept of Genetic algorithm and detail algorithmic steps",
+          "adjustment of free Parameters",
+          "Solution of typical control problems using genetic algorithm",
+          "Concept of some other search techniques like tabu search and ant colony",
+          "search techniques for solving optimization problems"
+        ]
+      },
+      {
+        "unitNumber": 5,
+        "title": "MATLAB Tool Box for Fuzzy Logic and Neural Network",
+        "topics": [
+          "GA application to optimization problems",
+          "Case studies: Identification and control of linear and nonlinear dynamic systems using MATLAB",
+          "Neural Network toolbox",
+          "Stability analysis of Neural Network interconnection systems",
+          "Implementation of fuzzy logic controller using MATLAB fuzzy logic toolbox",
+          "Stability analysis of fuzzy control systems"
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 4,
+    "code": "MCA-4103",
+    "name": "DevOps",
+    "credits": 4,
+    "referenceBooks": [
+      "E. Freeman, DevOps For Dummies, First Edition, John Wiley & Sons, 2019.",
+      "B. Sosinsky,Cloud Computing Bible, First Edition, Wiley-India, 2010.",
+      "Sonatype Company, Maven The Definitive Guide, Second Edition, O’Reilly Media,",
+      "List of Reference Books"
+    ],
+    "units": [
+      {
+        "unitNumber": 1,
+        "title": "Introduction of DevOps",
+        "topics": [
+          "DevOps and Software",
+          "Development Life Cycle",
+          "Waterfall Model",
+          "Agile Model",
+          "Continuous Integration & Deployment",
+          "Jenkins Containers and Virtual Development",
+          "Docker",
+          "Vagrant",
+          "Configuration Management Tools",
+          "Ansible",
+          "Puppet",
+          "Chef"
+        ]
+      },
+      {
+        "unitNumber": 2,
+        "title": "Jenkins",
+        "topics": [
+          "Continuous Integration with Jenkins",
+          "Configure Jenkins",
+          "Jenkins Management",
+          "Scheduling build Jobs",
+          "POLL SCM",
+          "Maven Build Scripts",
+          "Support for the GIT version control System",
+          "Types of Jenkins Jobs -Jenkins Build Pipeline",
+          "Parent and Child Builds",
+          "Sequential Builds",
+          "Jenkins Master & Slave Node Configuration",
+          "Jenkins Workspace Management",
+          "Securing Jenkins",
+          "Authentication",
+          "Authorization",
+          "Confidentiality",
+          "Creating Users",
+          "Jenkins Plugins",
+          "Installing Jenkins Plugins",
+          "SCM plugin",
+          "Build and test"
+        ]
+      },
+      {
+        "unitNumber": 3,
+        "title": "Version Control-GIT",
+        "topics": [
+          "GIT Features - 3-Tree Architecture",
+          "Clone /Commit/ Push",
+          "GIT Hub Projects",
+          "GIT Hub Management",
+          "GIT Rebase & Merge",
+          "GIT Stash",
+          "Reset",
+          "Checkout",
+          "GIT Clone",
+          "Fetch",
+          "Pull",
+          "Build tool",
+          "Maven: Maven Installation",
+          "Maven Build requirements",
+          "Maven POM Builds (pom.xml)",
+          "Maven Build Life Cycle- Maven Local Repository (.m2)",
+          "Maven Global Repository",
+          "Group ID",
+          "Artifact ID",
+          "Snapshot -Maven Dependencies",
+          "Maven Plugins"
+        ]
+      },
+      {
+        "unitNumber": 4,
+        "title": "Ansible",
+        "topics": [
+          "Introduction to Ansible",
+          "Ansible Server Configuration",
+          "Infrastructure Management",
+          "SSH Connection in Ansible Master",
+          "YAML Scripts",
+          "Host Inventory",
+          "Hosts and Groups",
+          "Host Variables",
+          "Group Variables",
+          "Host and Group Specific Data",
+          "Ad-hoc Commands",
+          "Playbooks",
+          "Variables",
+          "Conditionals",
+          "Loops",
+          "Blocks",
+          "Handlers",
+          "Templates",
+          "Modules",
+          "Core Modules",
+          "Extra Modules",
+          "Ansible Roles"
+        ]
+      },
+      {
+        "unitNumber": 5,
+        "title": "Docker",
+        "topics": [
+          "Docker Image",
+          "Docker Installation",
+          "Working with Docker Containers",
+          "Container",
+          "Docker Engine",
+          "Crating Containers with an Image",
+          "Working with Images",
+          "Docker Command Line Interphase",
+          "Docker Compose",
+          "Docker Hub",
+          "Docker Trusted Registry",
+          "Docker swarm",
+          "Docker attach",
+          "Docker File & Commands"
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 4,
+    "code": "MCA-4104",
+    "name": "Resource Management",
+    "credits": 4,
+    "referenceBooks": [
+      "K. Deb, Optimization for Engineering Design by, PHI Publishers, 2012",
+      "D.E.Goldberg, Genetic algorithms in Search, Optimization, and Machine learning,",
+      "Addison-Wesley Publishers",
+      "List of Reference Books"
+    ],
+    "units": [
+      {
+        "unitNumber": 1,
+        "title": "Linear Programming (L.P)",
+        "topics": [
+          "Revised Simplex Method",
+          "Dual simplex Method",
+          "Sensitivity Analysis DYNAMIC PROGRAMMING (D.P): Multistage decision processes",
+          "Concepts of sub optimization",
+          "Recursive Relation-calculus method",
+          "tabular method",
+          "LP as a case of D"
+        ]
+      },
+      {
+        "unitNumber": 2,
+        "title": "Classical Optimization Techniques",
+        "topics": [
+          "Single variable optimization without constraints",
+          "Multi variable optimization without constraints",
+          "multivariable optimization with constraints -method of Lagrange multipliers",
+          "Kuhn-Tucker conditions",
+          "NUMERICAL METHODS FOR OPTIMIZATION: Nelder Mead’s Simplex search method",
+          "Gradient of a function",
+          "Steepest descent method",
+          "Newton’s method"
+        ]
+      },
+      {
+        "unitNumber": 3,
+        "title": "Modern Methods of Optimization",
+        "topics": [
+          "Genetic Algorithm (GA): Differences and similarities between conventional and evolutionary algorithms",
+          "working principle",
+          "Genetic Operators- reproduction",
+          "crossover",
+          "mutation GENETIC PROGRAMMING (GP): Principles of genetic programming",
+          "terminal sets",
+          "functional sets",
+          "differences between GA & GP",
+          "Random population generation",
+          "Fuzzy Systems: Fuzzy set Theory",
+          "Optimization of Fuzzy systems"
+        ]
+      },
+      {
+        "unitNumber": 4,
+        "title": "Integer Programming",
+        "topics": [
+          "Graphical Representation",
+          "Gomory’s Cutting Plane Method",
+          "Balas’ Algorithm for Zero–One Programming",
+          "Branch-and-Bound Method",
+          "Application of Optimization in Design and Manufacturing System: Formulation of model- optimization of path syn",
+          "minimization of weight of a cantilever beam",
+          "general optimization model of a machining process",
+          "optimization of arc welding parameters",
+          "and general procedure in optimizing machining operations sequence"
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 4,
+    "code": "MCA-4105",
+    "name": "Brain Computer Interface",
+    "credits": 4,
+    "referenceBooks": [
+      "Rajesh. P. N. Rao, Brain-Computer Interfacing: An Introduction, Cambridge University",
+      "Press, First edition, 2013.",
+      "Jonathan Wolpaw, Elizabeth Winter Wolpaw, Brain Computer Interfaces: Principles",
+      "and practices, Oxford University Press, USA, First edition, January 2012."
+    ],
+    "units": [
+      {
+        "unitNumber": 1,
+        "title": "Introduction",
+        "topics": [
+          "Brain structure and function",
+          "Brain Computer Interface Types",
+          "Synchronous and Asynchronous",
+          "Invasive BCI",
+          "Partially Invasive BCI",
+          "Non Invasive BCI",
+          "Structure of BCI System",
+          "BCI Monitoring Hardware",
+          "ECoG",
+          "fMRI"
+        ]
+      },
+      {
+        "unitNumber": 2,
+        "title": "Brain Activation",
+        "topics": [
+          "Brain activation patterns",
+          "Spikes",
+          "Oscillatory potential and ERD",
+          "Slow cortical potentials",
+          "Movement potential rhythms",
+          "motor imagery",
+          "Stimulus related potentials",
+          "Visual Evoked Potentials",
+          "P300 and Auditory Evoked Potentials",
+          "Potentials related to cognitive tasks"
+        ]
+      },
+      {
+        "unitNumber": 3,
+        "title": "Feature Extraction Method",
+        "topics": [
+          "Data Processing",
+          "Spike sorting",
+          "Frequency domain analysis",
+          "Wavelet analysis",
+          "Time domain analysis",
+          "Spatial filtering",
+          "Principal Component Analysis (PCA)",
+          "Independent Component Analysis (ICA)",
+          "Artefacts reduction",
+          "Feature Extraction",
+          "Phase synchronization and coherence"
+        ]
+      },
+      {
+        "unitNumber": 4,
+        "title": "Machine Learning Methods for BCI",
+        "topics": [
+          "Classification techniques",
+          "Binary classification",
+          "Ensemble classification",
+          "Multiclass Classification",
+          "Evaluation of classification performance",
+          "Regression",
+          "Linear",
+          "Polynomial",
+          "RBF’s",
+          "Perceptron’s",
+          "Multilayer neural networks",
+          "Support vector machine",
+          "Graph theoretical functional connectivity analysis"
+        ]
+      },
+      {
+        "unitNumber": 5,
+        "title": "Applications of BCI",
+        "topics": [
+          "Invasive BCIs: decoding and tracking arm (hand) position",
+          "controlling prosthetic devices such as orthotic hands",
+          "Cursor",
+          "and robotic control using multi- electrode array implant",
+          "Cortical control of muscles via functional electrical stimulation",
+          "Noninvasive BCIs: P300 Mind Speller",
+          "Visual cognitive BCI",
+          "Emotion detection",
+          "Ethics of Brain-Computer Interfacing"
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 4,
+    "code": "MCA-4106",
+    "name": "Ethical Hacking",
+    "credits": 4,
+    "referenceBooks": [
+      "Daniel Graham, Ethical Hacking-A Hands-on Introduction to Breaking In, No Starch",
+      "Press, 2021.",
+      "P. Engebretson, The Basics of Hacking and Penetration Testing, Syngress; 2nd edition,",
+      "D.Stuttard, The Web Application Hacker’s Handbook, 2nd Edition, Wiley, 2011."
+    ],
+    "units": [
+      {
+        "unitNumber": 1,
+        "title": "Introduction",
+        "topics": [
+          "Overview of Ethical Hacking",
+          "Hacking concept",
+          "Need of Ethical hacking",
+          "Types of Hacking",
+          "Building the foundation for Ethical hacking",
+          "Hacking Phases",
+          "Role of Ethical Hacker",
+          "Types of Hackers",
+          "Roles and Responsibilities",
+          "Scope & limitations of hacking",
+          "Advantages & scope for hacking",
+          "Drawbacks & Limitation of hacking"
+        ]
+      },
+      {
+        "unitNumber": 2,
+        "title": "Cyber Threats",
+        "topics": [
+          "Threats & its categories",
+          "Hacking tools and techniques",
+          "Common Hacking Tools",
+          "Hacking Techniques & Approaches",
+          "Policies and Controls Information Security policies",
+          "Risk Management & Incident Management",
+          "Information Security controls",
+          "Data Management",
+          "Concept of Penetration testing",
+          "Types of Penetration testing",
+          "Phases of Penetration testing"
+        ]
+      },
+      {
+        "unitNumber": 3,
+        "title": "Viruses",
+        "topics": [
+          "Introduction to Virus",
+          "Worms & Trojan",
+          "Types of Virus",
+          "Fake Antiviruses",
+          "Working of Antivirus",
+          "Malware Analysis",
+          "Malware Detection Method"
+        ]
+      },
+      {
+        "unitNumber": 4,
+        "title": "Foot Printing",
+        "topics": [
+          "Sniffing",
+          "Social Engineering",
+          "Foot printing through Search Engines",
+          "Web Services",
+          "Information Gathering Using Google Advanced Search and Image Search",
+          "Foot printing through Google Hacking Database",
+          "Scanning Tools and Techniques",
+          "Scanning Pen Testing",
+          "Port Scanning & Countermeasures",
+          "Sniffing Network",
+          "Sniffing Concepts & Techniques",
+          "WireShark installing & concept",
+          "Sniffing Detection Techniques",
+          "Social Engineering Concepts",
+          "Social Engineering Techniques"
+        ]
+      },
+      {
+        "unitNumber": 5,
+        "title": "Case Study",
+        "topics": [
+          "Study of Hacking in India & across the globe",
+          "Principles of Ethical hacking",
+          "Basic Principle",
+          "Commandments of Ethical Hacking",
+          "Hacking Methodologies"
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 4,
+    "code": "MCA-4107",
+    "name": "Principles of Compiler Design",
+    "credits": 4,
+    "referenceBooks": [
+      "K. D. Cooper, L. Torczon, Engineering a Compiler,Morgan Kaufmann, Second",
+      "Edition, 2011.",
+      "A. V. Aho, M. S. Lam, R.Sethi, J. D. Ullman,Compilers: Principles, Techniques, and",
+      "Tools, Pearson, Second Edition, 2006."
+    ],
+    "units": [
+      {
+        "unitNumber": 1,
+        "title": "Introduction to Compilers",
+        "topics": [
+          "Role of compilers in software development",
+          "Structure of a compiler and its phases",
+          "Overview of compilation process",
+          "Lexical analysis and tokenization",
+          "Lexical analyzer generator tools"
+        ]
+      },
+      {
+        "unitNumber": 2,
+        "title": "Syntax Analysis",
+        "topics": [
+          "Context-free grammars",
+          "top-down parsing- bottom-up parsing",
+          "LL (1) and LR(1) grammars",
+          "Parse tables and parsing algorithms",
+          "LALR",
+          "Parser generator tools",
+          "YACC"
+        ]
+      },
+      {
+        "unitNumber": 3,
+        "title": "Semantic Analysis",
+        "topics": [
+          "Semantic errors and error recovery",
+          "Symbol tables and their organization",
+          "Type checking and type inference",
+          "Attribute grammars and semantic actions",
+          "syntax directed definition",
+          "bottom‐up evaluation of S-attributed definitions",
+          "Intermediate representation"
+        ]
+      },
+      {
+        "unitNumber": 4,
+        "title": "Code Generation",
+        "topics": [
+          "Overview of code generation",
+          "Target machine and runtime",
+          "environment",
+          "Three-address code and quadruples",
+          "Code generation for expressions",
+          "statements",
+          "and control structures",
+          "Activation records and runtime stack"
+        ]
+      },
+      {
+        "unitNumber": 5,
+        "title": "Code Optimization",
+        "topics": [
+          "Principles of code optimization",
+          "Local optimizations",
+          "constant folding",
+          "common subexpression elimination",
+          "Global optimizations",
+          "data flow analysis",
+          "register allocation",
+          "Loop optimizations and control flow optimizations",
+          "Code optimization tools and techniques"
+        ]
+      },
+      {
+        "unitNumber": 6,
+        "title": "Project Work",
+        "topics": [
+          "Students work on a practical project related to compiler design",
+          "Implementation of a simple compiler for a subset of a programming language",
+          "Project involves multiple phases of compilation"
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 4,
+    "code": "MCA-4108",
+    "name": "Internet of Things",
+    "credits": 4,
+    "referenceBooks": [
+      "D. Hanes, G. Salgueiro, P. Grossetete, R.Barton,J. Henry, IoT Fundamentals:",
+      "Networking Technologies, Protocols and Use Cases for Internet of Things, Cisco Press,",
+      "J. Holler, V. Tsiatsis, C. Mulligan, S. Avesand, S. Karnouskos, D. Boyle, From Machine-",
+      "to-Machine to the Internet of Things: Introduction to a New Age of Intelligence, First"
+    ],
+    "units": [
+      {
+        "unitNumber": 1,
+        "title": "Overview of IoT",
+        "topics": [
+          "An Architectural Overview",
+          "Building architecture",
+          "Main design principles and needed capabilities",
+          "An IoT architecture outline",
+          "standards considerations",
+          "M2M and IoT Technology Fundamentals- Devices and gateways",
+          "Local and wide area networking",
+          "Data management",
+          "Business processes in IoT",
+          "Everything as a Service (XaaS)",
+          "M2M and IoT Analytics",
+          "Knowledge Management"
+        ]
+      },
+      {
+        "unitNumber": 2,
+        "title": "Reference Architecture of IoT",
+        "topics": [
+          "IoT Architecture-State of the Art – Introduction",
+          "State of the art",
+          "Reference Model and architecture",
+          "IoT reference Model - IoT Reference Architecture Introduction",
+          "Functional View",
+          "Information View",
+          "Deployment and Operational View",
+          "Other Relevant architectural views",
+          "Real-World Design Constraints- Introduction",
+          "Technical Design constraints-hardware is popular again",
+          "Data representation and visualization",
+          "Interaction and remote control"
+        ]
+      },
+      {
+        "unitNumber": 3,
+        "title": "Data Link Layer & Network Layer Protocols",
+        "topics": [
+          "PHY/MAC Layer(3GPP MTC, IEEE 802.11, IEEE 802.15)",
+          "Wireless HART",
+          "Z-Wave",
+          "Bluetooth Low Energy",
+          "Zigbee Smart Energy",
+          "DASH7 - Network Layer-IPv4",
+          "IPv6",
+          "6LoWPAN",
+          "6TiSCH",
+          "DHCP",
+          "ICMP",
+          "CORPL",
+          "CARP"
+        ]
+      },
+      {
+        "unitNumber": 4,
+        "title": "Transport & Session Layer Protocols",
+        "topics": [
+          "Transport Layer (TCP, MPTCP, UDP, DCCP, SCTP)-(TLS, DTLS) Session Layer-HTTP",
+          "CoAP",
+          "XMPP",
+          "AMQP",
+          "MQTT"
+        ]
+      },
+      {
+        "unitNumber": 5,
+        "title": "Service Layer Protocols & Security",
+        "topics": [
+          "Service Layer -oneM2M",
+          "ETSI M2M",
+          "Security in IoT Protocols – MAC 802",
+          "6LoWPAN",
+          "Application Layer"
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 5,
+    "code": "MCA-5101",
+    "name": "Business Intelligence",
+    "credits": 4,
+    "referenceBooks": [
+      "R. Sharda, D.Delen, E.Turban, J.E.Aronson,T-P. Liang, David King, Business",
+      "Intelligence and Analytics: System for Decision Support, 10th Edition, Pearson Global",
+      "Edition, 2013.",
+      "J. Han, M. Kamber, J. Pei, Data Mining Concepts and Techniques, 2nd edition, Morgan"
+    ],
+    "units": [
+      {
+        "unitNumber": 1,
+        "title": "Introduction",
+        "topics": [
+          "Information Systems Support for Decision Making",
+          "An Early Framework for Computerized Decision Support",
+          "The Concept of Decision Support Systems",
+          "A Framework for Business Intelligence",
+          "Business Analytics Overview",
+          "and Brief Introduction to Big Data Analytics"
+        ]
+      },
+      {
+        "unitNumber": 2,
+        "title": "Decision, Making Process",
+        "topics": [
+          "The Intelligence Phase",
+          "Design Phase",
+          "Choice Phase",
+          "Implementation Phase",
+          "Decision Support Systems Capabilities",
+          "Decision Support Systems Classification",
+          "Decision Support Systems Components"
+        ]
+      },
+      {
+        "unitNumber": 3,
+        "title": "Basic Concepts of Neural Networks",
+        "topics": [
+          "Developing Neural Network-Based Systems",
+          "Illuminating the Black Box of ANN with Sensitivity",
+          "Support Vector Machines",
+          "A Process Based Approach to the Use of SVM",
+          "Nearest Neighbor Method for Prediction",
+          "Sentiment Analysis Overview",
+          "Sentiment Analysis Applications",
+          "Sentiment Analysis Process",
+          "Sentiment Analysis",
+          "Speech Analytics"
+        ]
+      },
+      {
+        "unitNumber": 4,
+        "title": "Decision Support Systems Modeling",
+        "topics": [
+          "Structure of mathematical models for decision support",
+          "Certainty",
+          "Uncertainty",
+          "and Risk",
+          "Decision modeling with spreadsheets",
+          "Mathematical programming optimization",
+          "Decision Analysis with Decision Tables and Decision Trees",
+          "Multi-Criteria Decision Making with Pairwise Comparisons"
+        ]
+      },
+      {
+        "unitNumber": 5,
+        "title": "Automated Decision Systems",
+        "topics": [
+          "The Artificial Intelligence field",
+          "Basic concepts of Expert Systems",
+          "Applications of Expert Systems",
+          "Structure of Expert Systems",
+          "Knowledge Engineering",
+          "and Development of Expert Systems"
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 5,
+    "code": "MCA-5102",
+    "name": "Natural Language Processing",
+    "credits": 4,
+    "referenceBooks": [
+      "Eisenstein, Jacob. Introduction to Natural Language Processing. United Kingdom: MIT",
+      "Press, 2019.",
+      "Dale R., Moisl H. and Somers H., Handbook of Natural Language Processing, CRC",
+      "Press, 2nd Edition, 2010."
+    ],
+    "units": [
+      {
+        "unitNumber": 1,
+        "title": "Introduction to NLP",
+        "topics": [
+          "Definition and Scope of NLP",
+          "Historical Developments and Milestones",
+          "Language Understanding and Generation",
+          "Challenges in NLP",
+          "Text Preprocessing",
+          "Tokenization",
+          "Stemming",
+          "Lemmatization",
+          "Stop Word Removal"
+        ]
+      },
+      {
+        "unitNumber": 2,
+        "title": "Linguistic Concepts and Language Modeling",
+        "topics": [
+          "Basics of Morphology",
+          "Regular Expressions",
+          "Their Limitations",
+          "Finite-State Automata",
+          "N-grams and Language Modeling",
+          "Probability Distribution and Smoothing Techniques",
+          "Part-of-Speech Tagging",
+          "Hidden Markov Models",
+          "Viterbi Algorithm"
+        ]
+      },
+      {
+        "unitNumber": 3,
+        "title": "Syntax Analysis and Parsing",
+        "topics": [
+          "Context-Free Grammars and Syntax Rules",
+          "Parsing Techniques: Top-Down",
+          "Bottom-Up",
+          "Efficient Parsing for Context-Free Grammars (CFGs)",
+          "Statistical Parsing and Probabilistic CFGs (PCFGs)"
+        ]
+      },
+      {
+        "unitNumber": 4,
+        "title": "Semantics Analysis and Sentiment Analysis",
+        "topics": [
+          "Semantic Roles and Predicate- Argument Structures",
+          "Sentiment Analysis: Lexicon-Based and Machine Learning Approaches",
+          "Handling Sarcasm and Irony"
+        ]
+      },
+      {
+        "unitNumber": 5,
+        "title": "Advanced Topics in NLP",
+        "topics": [
+          "Basics of Neural Networks and Backpropagation",
+          "Recurrent Neural Networks (RNNs)",
+          "LSTMs",
+          "Word Embedding",
+          "Word2Vec",
+          "Rule-Based and Statistical Machine Translation",
+          "Text Generation Techniques",
+          "Named Entity Recognition (NER)",
+          "Discourse Analysis"
+        ]
+      },
+      {
+        "unitNumber": 6,
+        "title": "Ethical Considerations in NLP",
+        "topics": [
+          "Bias and Fairness in NLP Models",
+          "Privacy Concerns And Data Anonymization",
+          "Social Implications Of AI And NLP Technologies",
+          "Future Directions And Research Areas",
+          "Students Choose An NLP Topic of Interest",
+          "Conduct Literature Review and Analysis",
+          "Present Findings and Implications"
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 3,
+    "code": "MCA-5103",
+    "name": "Pattern Recognition",
+    "credits": 4,
+    "referenceBooks": [
+      "Robert B. Macy, Abhijit S. Pandya, Pattern Recognition with Neural Networks in C++",
+      ", CRC Press , 2020.",
+      "E. Gose, R. Johnson Baugh, S. Jost,Pattern recognition and image processing, First",
+      "Edition, Pearson, 2015."
+    ],
+    "units": [
+      {
+        "unitNumber": 1,
+        "title": "Course Content & Lab Exercises",
+        "topics": [
+          "Module 1 Introduction: Definition of Pattern Recognition",
+          "Feature Detection",
+          "Feature selection",
+          "Classification Review of Probability Theory",
+          "Conditional Probability",
+          "Regular Pattern",
+          "Irregular Pattern",
+          "Approaches to Pattern Recognition",
+          "Parametric",
+          "Non-Parametric Approaches"
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 3,
+    "code": "MCA-5104",
+    "name": "Next Generation Networks",
+    "credits": 4,
+    "referenceBooks": [
+      "S. Hagen, IPv6 Essentials, O'Reilly Media; 3rd edition, 2014.",
+      "A.K Telukder, R. R Yavagal, Mobile Computing, TMH, 2005.",
+      "K. Pahlavan, P.Krishnamurthy, Principle of wireless Networks, Pearson 2002.",
+      "T.D. Nadeau, K. Gray, SDN ‐ Software Defined Networks, O'Reilly, 2013."
+    ],
+    "units": [
+      {
+        "unitNumber": 1,
+        "title": "Basic Networking Principles & Concepts",
+        "topics": [
+          "OSI and TCP/IP Model",
+          "IPv4 Revisited: Issues with IPv4 Address",
+          "Next Generation Internet Protocol: IPv6 – Introduction & Applications IPv6 Header Format Comparison of IPv4 an",
+          "IPv6 Addressing Model",
+          "IPv6 Address Abbreviation IPv6 Address Types- Unicast",
+          "Anycast",
+          "Multicast",
+          "IPv6 Address Scope: Link local",
+          "Unique Local",
+          "Global",
+          "Extended Unique Identifier: EUI:64 Subnetting in IPv6-I",
+          "Subnetting in IPv6- II",
+          "Subnetting in IPv6 – III",
+          "Auto configuration in IPv6 & it’s different mechanisms",
+          "Stateless and Stateful auto configuration",
+          "DHCP for IPv6"
+        ]
+      },
+      {
+        "unitNumber": 2,
+        "title": "IPv6 Transition Mechanisms",
+        "topics": [
+          "Dual Stack Tunneling-I Tunneling-II Header Translation",
+          "NAT Routing in IPv6: Introduction Comparison between different routing protocols for IPv4 and IPv6 Networks",
+          "RIP & RIPng OSPF & OSPFv3 BGP and BGP+",
+          "Mobility in IPv6- Issues and Direction towards research in IPv6 networks"
+        ]
+      },
+      {
+        "unitNumber": 3,
+        "title": "Overview of Wireless n/w. and Technologies",
+        "topics": [
+          "Different generations",
+          "Introduction to 1G",
+          "3G and 4G",
+          "Bluetooth",
+          "Radio frequency identification(RFID)",
+          "Wireless Broadband",
+          "Mobile IP: Introduction",
+          "Advertisement",
+          "Registration",
+          "TCP connections",
+          "two level addressing",
+          "abstract mobility management model",
+          "performance issue",
+          "routing in mobile host",
+          "Adhoc networks",
+          "Mobile transport layer: Indirect TCP",
+          "Snooping TCP",
+          "Mobile TCP",
+          "Time out freezing",
+          "Selective retransmission",
+          "transaction oriented TCP"
+        ]
+      },
+      {
+        "unitNumber": 4,
+        "title": "Wireless Application Protocol(WAP), MMS, GPRS application CDMA and 3G",
+        "topics": [
+          "Spread-spectrum Technology",
+          "FHSS",
+          "DSSS",
+          "CDMA versus GSM",
+          "Wireless data",
+          "third generation networks",
+          "applications in 3G Wireless LAN",
+          "WiFi v/s 3G Voice over Internet protocol and convergence",
+          "Voice over IP",
+          "323 framework for voice over IP",
+          "comparison between H",
+          "323 ad SIP",
+          "Real time protocols",
+          "convergence technologies",
+          "call routing",
+          "voice over IP applications",
+          "Mobile VoIP",
+          "Security issues in mobile Information security",
+          "security techniques and algorithms",
+          "security framework for mobile environment"
+        ]
+      },
+      {
+        "unitNumber": 5,
+        "title": "SDN Background and Motivation",
+        "topics": [
+          "Evolving network requirements‐The SDN Approach: Requirements",
+          "SDN Architecture",
+          "Characteristics of Software‐Defined Networking",
+          "SDN and NFV Related Standards: Standards‐Developing Organizations",
+          "Industry Consortia",
+          "Open Development Initiatives"
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 3,
+    "code": "MCA-5105",
+    "name": "Cryptography & Network Security",
+    "credits": 4,
+    "referenceBooks": [
+      "J. Katz, Y. Lindell, Introduction to Modern Cryptography. Chapman & Hall/CRC Press,",
+      "W. Stallings, Cryptography and Network Security: Principles and Practice, 7th Ed.",
+      "Pearson Publishers, 2017.",
+      "B. A. Forouzan,Cryptographyand Network Security:6th Ed. McGraw-Hill,2017."
+    ],
+    "units": [
+      {
+        "unitNumber": 1,
+        "title": "Introduction to Cryptography",
+        "topics": [
+          "Introduction to Cryptography",
+          "Types of Attacks",
+          "Symmetric Key Cryptography",
+          "Data Encryption Standard (DES)",
+          "Differential and Linear cryptanalysis",
+          "Advanced Encryption Standard (AES)",
+          "modes of operation",
+          "Stream Ciphers: Feedback shift registers",
+          "Asymmetric Key Cryptography",
+          "Applications of Asymmetric Cryptosystems",
+          "RSA Rabin",
+          "Elgamal",
+          "Probabilistic Cryptosystems",
+          "Elliptic Curve Cryptography (ECC)",
+          "Diffie-Hellman key exchange protocol",
+          "Chinese Remainder Theorem (CRT)"
+        ]
+      },
+      {
+        "unitNumber": 2,
+        "title": "Data Integrity and Authentication",
+        "topics": [
+          "Message Authentication Code (MAC)",
+          "Hash function properties",
+          "General model for iterated hash functions -MD5",
+          "Secure Hash Algorithms",
+          "HMAC",
+          "attacks on hash functions",
+          "Digital Signatures",
+          "509 digital certificate",
+          "Kerberos",
+          "Zero- Knowledge Protocol"
+        ]
+      },
+      {
+        "unitNumber": 3,
+        "title": "Firewalls and Web Security",
+        "topics": [
+          "IPsec: AH and ESP",
+          "IKE- SSL/TLS",
+          "Secure Shell (SSH) application-OpenSSL",
+          "Packet filters",
+          "Application-level gateways",
+          "Intrusion detection and Prevention systems"
+        ]
+      },
+      {
+        "unitNumber": 4,
+        "title": "Wireless Security",
+        "topics": [
+          "DoS and DDoS attacks",
+          "Security issues and challenges in WSN",
+          "Wireless Application Protocol (WAP)",
+          "Wireless LAN Security",
+          "Security in GSM"
+        ]
+      },
+      {
+        "unitNumber": 5,
+        "title": "Advanced Cryptographic Techniques",
+        "topics": [
+          "Multiparty Computation and Secret Sharing",
+          "Secret-Sharing Simulation",
+          "Security against Active Corruption-BGW Protocol (Active, Honest Majority)",
+          "Homomorphic Encryption",
+          "Lattice Cryptography"
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 3,
+    "code": "MCA-5106",
+    "name": "Modelling and Simulations",
+    "credits": 4,
+    "referenceBooks": [
+      "(Editors) Bernard P. Zeigler, Lin Zhang, Yuanjun LaiLi, Model Engineering for",
+      "Simulation. United Kingdom, Elsevier Science, 2019.",
+      "Madachy, Raymond J., and Houston, Daniel, What Every Engineer Should Know",
+      "About Modeling and Simulation, United Kingdom, CRC Press, 2017."
+    ],
+    "units": [
+      {
+        "unitNumber": 1,
+        "title": "Introduction of Simulation and Modelling",
+        "topics": [
+          "Definition",
+          "Simulation Basics",
+          "Handling Stepped and Event-based Time in Simulations",
+          "Discrete versus Continuous Modelling",
+          "Numerical Techniques",
+          "Sources and Propagation of Error"
+        ]
+      },
+      {
+        "unitNumber": 2,
+        "title": "Simulations and Types",
+        "topics": [
+          "Dynamical",
+          "Finite State",
+          "and Complex Model Simulations",
+          "Graph or Network Transitions based Simulations",
+          "Actor based Simulations",
+          "Mesh-Based Simulations",
+          "and Hybrid Simulations"
+        ]
+      },
+      {
+        "unitNumber": 3,
+        "title": "Data and Simulation Models",
+        "topics": [
+          "Converting to Parallel and Distributed Simulations",
+          "Partitioning the Data",
+          "Partitioning the Algorithms",
+          "Handling Inter-partition Dependencies"
+        ]
+      },
+      {
+        "unitNumber": 4,
+        "title": "Probability and Statistics for Simulations and Analysis",
+        "topics": [
+          "Introduction to Queues and Random Noise",
+          "Random Variates Generation",
+          "Sensitivity Analysis"
+        ]
+      },
+      {
+        "unitNumber": 5,
+        "title": "Simulations Results Analysis and Viewing Tools",
+        "topics": [
+          "Display Forms: Tables",
+          "Graphs",
+          "Multidimensional Visualization",
+          "Terminals",
+          "X and MS Windows",
+          "and Web Interfaces",
+          "Validation of Model Result"
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 5,
+    "code": "MCA-5107",
+    "name": "Mobile Application Development",
+    "credits": 4,
+    "referenceBooks": [
+      "L. Darcey, S. Conder, Android Wireless Application Development, Pearson Education,",
+      "2nd ed., 2011.",
+      "List of Reference Books",
+      "M. L. Murphy, Beginning Android, Wiley India Pvt Ltd, 2012"
+    ],
+    "units": [
+      {
+        "unitNumber": 1,
+        "title": "Android and Its Tools",
+        "topics": [
+          "Android platform",
+          "java JDK and Android SDK",
+          "Android Development Tools (ADTs) and Virtual Devices (AVDs)",
+          "Emulators",
+          "Dalvik Virtual Machine",
+          "Difference between JVM and DVM",
+          "Steps to install and configure Android studio and SDK",
+          "Anatomy of Android Application",
+          "Android Manifest file"
+        ]
+      },
+      {
+        "unitNumber": 2,
+        "title": "Android Applications and Design Essentials",
+        "topics": [
+          "Android Application Design Essentials",
+          "Android terminologies",
+          "Application Context",
+          "Activities",
+          "Services",
+          "Intents",
+          "Receiving and Broadcasting Intents",
+          "Android Manifest File and its common settings",
+          "Using Intent Filter",
+          "Permissions",
+          "Multimedia Framework: Bluetooth",
+          "Animations",
+          "SQLite databases: Creation and Connection"
+        ]
+      },
+      {
+        "unitNumber": 3,
+        "title": "UI Components and Layout",
+        "topics": [
+          "Control Flow",
+          "Directory structure",
+          "Components of a Screen",
+          "Fundamentals UI Design",
+          "Linear Layout",
+          "Absolute Layout",
+          "Frame layout",
+          "Table layout",
+          "Reliable Layout",
+          "Drawing and Working with Animation"
+        ]
+      },
+      {
+        "unitNumber": 4,
+        "title": "Testing Android Applications",
+        "topics": [
+          "Testing Android applications",
+          "Publishing Android application",
+          "Using Android preferences",
+          "Managing Application resources in a hierarchy",
+          "working with different types of resources"
+        ]
+      },
+      {
+        "unitNumber": 5,
+        "title": "Security and Application Deployment",
+        "topics": [
+          "SMS Telephony",
+          "Location Based Services",
+          "Android Security Model",
+          "Declaring and using permission using custom permission",
+          "Become a Publisher",
+          "Developer Console"
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 5,
+    "code": "MCA-5108",
+    "name": "Quantum Computing",
+    "credits": 4,
+    "referenceBooks": [
+      "M. A. Nielsen, L. Isaac Chuang, Quantum Computation and Quantum Information,",
+      "Cambridge University Press, 10th Anniversary Edition, 2010.",
+      "de Vries, Quantum Computation: An Introduction for Engineers and Computer",
+      "Scientists, Books on Demand, First Published Edition, 2012."
+    ],
+    "units": [
+      {
+        "unitNumber": 1,
+        "title": "Qubits and Quantum States",
+        "topics": [
+          "Introduction to Quantum Computing: Quantum Bits",
+          "Bloch Sphere Representation of a Qubit",
+          "Multiple Qubits",
+          "Classical & quantum information",
+          "quantum computing laws of physics",
+          "quantum information",
+          "quantum computers",
+          "vector spaces",
+          "postulates of quantum mechanics",
+          "linear combinations",
+          "basis & dimensions",
+          "inner products",
+          "Cauchy-schwart triangle inequalities"
+        ]
+      },
+      {
+        "unitNumber": 2,
+        "title": "Matrices & Operators - Pauli operators, outer products & matrix representation, ",
+        "topics": [
+          "Matrices & Operators - Pauli operators",
+          "outer products & matrix representation",
+          "Hermitian",
+          "unitary & normal operators",
+          "eigenvalues and eigen vectors",
+          "characteristic equation",
+          "trace of an operator",
+          "expectation value of an operator",
+          "projection operators"
+        ]
+      },
+      {
+        "unitNumber": 3,
+        "title": "Quantum Gates and Circuits",
+        "topics": [
+          "classical logic gates circuits",
+          "one qubit quantum gates",
+          "Hadamard gate",
+          "two qubit quantum gates- the CNOT gate",
+          "three qubit quantum gates- The Fredkin gate",
+          "The Toffoli gate",
+          "quantum circuits",
+          "universal quantum gates",
+          "Entanglement",
+          "exchange of information using entangled particles",
+          "Bell‘s states",
+          "Bipartite systems and the Bell basis"
+        ]
+      },
+      {
+        "unitNumber": 4,
+        "title": "Quantum Algorithms",
+        "topics": [
+          "classical to quantum Turing machines",
+          "computational complexity and entanglement",
+          "classes of quantum algorithms",
+          "Deutsch‘s algorithm",
+          "The Deutsch-Josza Algorithm",
+          "Shor‘s Algorithm",
+          "Grover‘s Algorithm",
+          "Simon‘s algorithm",
+          "quantum search algorithm"
+        ]
+      },
+      {
+        "unitNumber": 5,
+        "title": "Quantum Cryptography",
+        "topics": [
+          "information content in a signal",
+          "entropy and Shannon‘s information theory",
+          "deterministic versus probabilistic photon behavior",
+          "state description",
+          "superposition and uncertainty",
+          "measurement of superposition states",
+          "an augmented probabilistic model",
+          "a photon coincidence experiment",
+          "BB84-emergence of quantum cryptography"
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 3,
+    "code": "MCA-5109",
+    "name": "Bioinformatics",
+    "credits": 4,
+    "referenceBooks": [
+      "B. Heidelberg, Bioinformatics and Genome Analysis. Germany: Springer, 2013.",
+      "M.Yaseen Sofi, A.Shafi, K. Z.Masoodi, Bioinformatics for Everyone, Netherlands:",
+      "Elsevier Science, 2021.",
+      "Yang, Zheng Rong, Machine Learning Approaches to Bioinformatics, Singapore:"
+    ],
+    "units": [
+      {
+        "unitNumber": 1,
+        "title": "Introduction to Bioinformatics and Scoring Matrices",
+        "topics": [
+          "Scope and applications of bioinformatics",
+          "Alignment of pairs of sequences",
+          "Introduction: Definition of sequence alignment",
+          "Methods",
+          "Dot matrix sequence comparison",
+          "Similarity searches",
+          "PAM and BlOSUM matrix",
+          "Dayhoff mutation matrix",
+          "construction of PAM and BLOSUM matrix",
+          "Differences between PAM & BLOSUM"
+        ]
+      },
+      {
+        "unitNumber": 2,
+        "title": "Sequence Alignment - Pairwise and Multiple",
+        "topics": [
+          "Dynamic programming algorithm for sequence alignment",
+          "Global Alignment: Needleman Wunsch",
+          "Local Alignment: Smith-Waterman",
+          "Gap penalty",
+          "Assessing the significance of an alignment",
+          "Dynamic programming",
+          "progressive methods",
+          "Iterative methods",
+          "MSA using CLUSTAL W",
+          "PILEUP and CLUSTAL X",
+          "purpose and applications of multiple sequence alignment"
+        ]
+      },
+      {
+        "unitNumber": 3,
+        "title": "Databases and Data Sources in Bioinformatics",
+        "topics": [
+          "Database searching for similar sequences",
+          "Sequence similarity search",
+          "FASTA sequence database similarity search",
+          "BLAST sequence database similarity search",
+          "and other methods of comparing databases of sequences and patterns"
+        ]
+      },
+      {
+        "unitNumber": 4,
+        "title": "Structural Bioinformatics",
+        "topics": [
+          "Functional Annotation",
+          "Protein structure prediction",
+          "homology modeling",
+          "and protein databases",
+          "Docking and protein-ligand interactions",
+          "and molecular dynamics simulations"
+        ]
+      },
+      {
+        "unitNumber": 5,
+        "title": "Emerging Trends in Bioinformatics",
+        "topics": [
+          "Current trends in bioinformatics",
+          "including single-cell sequencing",
+          "metagenomics",
+          "and personalized medicine",
+          "Ethical considerations in bioinformatics",
+          "privacy",
+          "and responsible data sharing"
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 5,
+    "code": "MCA-5110",
+    "name": "Blockchain Architecture Design",
+    "credits": 4,
+    "referenceBooks": [
+      "B. Singhal, G. Dhameja, P. Sekhar Panda, Beginning Blockchain, A Beginner’s Guide",
+      "to Building Blockchain Solutions, 1st edition, Apress, New York, 2018.",
+      "J. J. Bambara, P. R. Allen, Blockchain: a practical guide to developing business, law and",
+      "technology solutions, 1st edition, McGraw-Hill publication, New York,2018."
+    ],
+    "units": [
+      {
+        "unitNumber": 1,
+        "title": "Fundamentals of Blockchain",
+        "topics": [
+          "Blockchain: Importance and features",
+          "Layers of Blockchain: application layer",
+          "execution layer",
+          "semantic layer",
+          "propagation layer",
+          "consensus layer",
+          "Types of Blockchain",
+          "Blockchain in practical use today",
+          "Blockchain governance challenges",
+          "Blockchain technical challenges"
+        ]
+      },
+      {
+        "unitNumber": 2,
+        "title": "Blockchain for Enterprise",
+        "topics": [
+          "Blockchain Components and Concepts",
+          "Block Header and Identifiers",
+          "Linking Blocks in the Blockchain",
+          "Mining and Consensus: Aggregating transactions into Blocks",
+          "Mining the Block",
+          "Validating and Assembling of Blocks",
+          "Selecting Chains of Blocks"
+        ]
+      },
+      {
+        "unitNumber": 3,
+        "title": "Transactions and Bitcoin Network",
+        "topics": [
+          "Transactions: Lifecycle",
+          "Structure",
+          "Inputs and Outputs",
+          "Standard Transactions - Bitcoin Network: Network discovery for a new node",
+          "Block propagation"
+        ]
+      },
+      {
+        "unitNumber": 4,
+        "title": "Bitcoin Client",
+        "topics": [
+          "Consensus in Bitcoin: Proof of Work (PoW)",
+          "Mining the Block",
+          "Changing the Consensus Rules - Bitcoin Core: Bitcoin core application programming interface",
+          "running a bitcoin core node",
+          "Alternative clients",
+          "libraries and toolkits",
+          "Bitcoin Addresses: Implementing Keys and Addresses in Python –Wallets"
+        ]
+      },
+      {
+        "unitNumber": 5,
+        "title": "Security and Privacy Practices",
+        "topics": [
+          "Security Architecture principles",
+          "Technical and inherent risks of the blockchain technology Attacks on Privacy: Blockchain and non-blockchain ba",
+          "Risks and Limitations of Blockchain",
+          "User security best practices: physical bitcoin storage",
+          "hardware wallets",
+          "balancing risk",
+          "diversifying risk",
+          "multi signature and governance"
+        ]
+      },
+      {
+        "unitNumber": 6,
+        "title": "Blockchain Architecture and Applications",
+        "topics": [
+          "Design methodology for blockchain applications: blockchain application templates",
+          "blockchain application development",
+          "Ethereum",
+          "Solidity",
+          "Deploying a sample application: Blockchain and betting",
+          "Colored coins",
+          "Counterparty",
+          "Blockchain Use Cases"
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 5,
+    "code": "MCA-5111",
+    "name": "Information Retrieval",
+    "credits": 4,
+    "referenceBooks": [
+      "Manning, Christopher D. An introduction to information retrieval. Cambridge university",
+      "press, 2015.",
+      "Grigoris Antoniou, Paul Groth, Frank van Harmelen, Rinke Hoekstra, A Semantic Web",
+      "Primer, 3rd edition The MIT Press Cambridge, Massachusetts London, England, 2012."
+    ],
+    "units": [
+      {
+        "unitNumber": 1,
+        "title": "Boolean Retrieval",
+        "topics": [
+          "An example information retrieval problem",
+          "A first take at building an inverted index",
+          "Processing Boolean queries",
+          "The extended Boolean model versus ranked retrieval",
+          "The term vocabulary and postings list",
+          "Document delineation and character sequence decoding",
+          "Tokenization",
+          "Stemming and lemmatization",
+          "Positional postings and phrase queries"
+        ]
+      },
+      {
+        "unitNumber": 2,
+        "title": "Dictionaries and Tolerant Retrieval",
+        "topics": [
+          "Search structures for dictionaries",
+          "Wildcard queries",
+          "k-gram indexes for wildcard queries",
+          "Spelling correction",
+          "Index construction",
+          "Index compression"
+        ]
+      },
+      {
+        "unitNumber": 3,
+        "title": "Scoring, Term Weighting and Vector Space Model",
+        "topics": [
+          "Parametric and zone indexes",
+          "Inverse document frequency",
+          "Tf-idf weighting",
+          "The vector space model for scoring",
+          "Variant Tf-idf functions",
+          "Computing scores in a complete search system",
+          "Components of an information retrieval system"
+        ]
+      },
+      {
+        "unitNumber": 4,
+        "title": "Evaluation in Information Retrieval",
+        "topics": [
+          "Standard test collections",
+          "Evaluation of unranked retrieval sets",
+          "Evaluation of ranked retrieval results",
+          "A broader perspective: System quality and user utility",
+          "XML retrieval",
+          "The Probability Ranking Principle",
+          "Language models for information retrieval",
+          "The query likelihood model",
+          "Language modeling versus other approaches in IR",
+          "Extended language modeling approaches"
+        ]
+      },
+      {
+        "unitNumber": 5,
+        "title": "Semantic Web Vision",
+        "topics": [
+          "Todays’ web",
+          "Examples of the semantic web from today’s web",
+          "Semantic web technologies",
+          "layered approach",
+          "Structured web documents in XML: The XML language",
+          "Structuring",
+          "Namespaces",
+          "Querying and Addressing XML documents",
+          "Processing"
+        ]
+      },
+      {
+        "unitNumber": 6,
+        "title": "Describing Web Resources",
+        "topics": [
+          "RDF Schema syntax and language",
+          "Direct Inference System",
+          "Querying RQL",
+          "Web Ontology Language: Introduction",
+          "OWL language",
+          "OWL in OWL",
+          "Future extensions"
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 5,
+    "code": "MCA-5112",
+    "name": "Mobile Computing",
+    "credits": 4,
+    "referenceBooks": [
+      "A. K. Telukder, R. R Yavagal,Mobile Computing Technology, Applications and",
+      "service creatio, TMH. Mobile Computing, Raj Kamal by Oxford, 2006.",
+      "W. Stallings,Wireless Communications & Networks, Second Edition, by Pearson,",
+      "List of Reference Books"
+    ],
+    "units": [
+      {
+        "unitNumber": 1,
+        "title": "Introduction of Mobile Computing",
+        "topics": [
+          "History",
+          "Types",
+          "Benefits",
+          "Application",
+          "Evolution",
+          "and Security Concern regarding Mobile Computing",
+          "Different Propagation Modes",
+          "Wireless Architecture and its types",
+          "Needs of mobile user"
+        ]
+      },
+      {
+        "unitNumber": 2,
+        "title": "Cellular Concept",
+        "topics": [
+          "Cellular system",
+          "Geometry cell and concept of frequency reuse",
+          "Channel Assignment Strategies Distance to frequency reuse ratio"
+        ]
+      },
+      {
+        "unitNumber": 3,
+        "title": "Telecommunication System",
+        "topics": [
+          "Channel allocation",
+          "Call routing Architecture",
+          "PLMN interface",
+          "Addresses and identifiers",
+          "Network aspects",
+          "Frequency allocation",
+          "authentication and security",
+          "Handoffs Technique",
+          "GPRS: Network operation",
+          "Data services",
+          "Billing and charging"
+        ]
+      },
+      {
+        "unitNumber": 4,
+        "title": "Mobile IP",
+        "topics": [
+          "Need of mobile IP",
+          "IP packet delivery",
+          "Agent Discovery",
+          "Registration",
+          "Tunneling and encapsulation",
+          "Route optimization",
+          "IP Handoff"
+        ]
+      },
+      {
+        "unitNumber": 5,
+        "title": "Mobile Ad Hoc Wireless Networks",
+        "topics": [
+          "Benefits Difference",
+          "Routing protocols for ad hoc wireless networks: DSDV and AODV"
+        ]
+      }
+    ]
+  }
+]
